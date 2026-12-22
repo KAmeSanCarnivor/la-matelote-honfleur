@@ -1,40 +1,38 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Matelote - Restaurant sur le Vieux Port d'Honfleur</title>
-    <meta name="description" content="Restaurant de poissons au cœur d'Honfleur, face aux bassins. Terrasse et salle à l'étage. Carte, menus et réservations.">
-    <link rel="canonical" href="https://restaurant-lamatelote-honfleur.fr/">
-
-    <!-- Icônes -->
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
-    <!-- Aperçu lors du partage (WhatsApp, Facebook...) : mettre à jour l'adresse de og:image si le nom de domaine change -->
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="fr_FR">
-    <meta property="og:site_name" content="La Matelote">
-    <meta property="og:title" content="La Matelote - Restaurant sur le Vieux Port d'Honfleur">
-    <meta property="og:description" content="Restaurant de poissons au cœur d'Honfleur, face aux bassins. Terrasse et salle à l'étage. Carte, menus et réservations.">
-    <meta property="og:url" content="https://restaurant-lamatelote-honfleur.fr/">
-    <meta property="og:image" content="https://restaurant-lamatelote-honfleur.fr/apercu-partage.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Façade et terrasse du restaurant La Matelote à Honfleur">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="style.css?v=8">
-
-    <!-- Données structurées (Google) : à garder identiques aux informations visibles sur la page -->
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Matelote, restaurant de poissons face au Vieux Bassin de Honfleur</title>
+<meta name="description" content="Restaurant de poissons face au Vieux Bassin de Honfleur. Terrasse et salle à l'étage. Carte, menus de 25 à 39 € et réservations.">
+<link rel="canonical" href="https://restaurant-lamatelote-honfleur.fr/">
+<meta name="theme-color" content="#F7B520">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/cormorantgaramond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alexbrush-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="sylvestre.css?v=1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="La Matelote">
+<meta property="og:title" content="La Matelote, restaurant de poissons face au Vieux Bassin de Honfleur">
+<meta property="og:description" content="Restaurant de poissons face au Vieux Bassin de Honfleur. Terrasse et salle à l'étage. Carte, menus de 25 à 39 € et réservations.">
+<meta property="og:url" content="https://restaurant-lamatelote-honfleur.fr/">
+<meta property="og:image" content="https://restaurant-lamatelote-honfleur.fr/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Façade et terrasse du restaurant La Matelote à Honfleur">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Restaurant",
         "name": "La Matelote",
         "url": "https://restaurant-lamatelote-honfleur.fr/",
-        "description": "Restaurant de poissons au cœur d'Honfleur, face aux bassins. Terrasse et salle à l'étage.",
+        "description": "Restaurant de poissons au cœur de Honfleur, face aux bassins. Terrasse et salle à l'étage.",
         "image": [
             "https://restaurant-lamatelote-honfleur.fr/apercu-partage.jpg",
             "https://restaurant-lamatelote-honfleur.fr/image_facade_matelote.jpg",
@@ -53,6 +51,7 @@
         },
         "geo": { "@type": "GeoCoordinates", "latitude": 49.4196119, "longitude": 0.2323015 },
         "hasMap": "https://www.google.com/maps/place/La+Matelote/@49.4196119,0.2297266,17z",
+        "hasMenu": "https://restaurant-lamatelote-honfleur.fr/#carte",
         "servesCuisine": ["Poissons et fruits de mer", "Française"],
         "priceRange": "€€",
         "acceptsReservations": "True",
@@ -72,458 +71,252 @@
     </script>
 </head>
 <body>
+<a class="evitement" href="#carte" data-en="Skip to the menu" data-es="Ir a la carta" data-it="Vai alla carta" data-nl="Naar de kaart" data-de="Zur Speisekarte" data-kr="메뉴로 바로가기">Aller à la carte</a>
 
-    <!-- HEADER / BANDEAU HAUT -->
-    <header class="site-header">
-        <div class="container header-container">
-            <div class="logo">
-                <h1>La Matelote</h1>
-                <span class="subtitle">Honfleur</span>
-            </div>
-            <div class="header-info">
-                <div id="horaire-container" class="badge-horaire">
-                    <span class="dot"></span> <span id="horaire-du-jour">Chargement des horaires...</span>
-                </div>
-                <div class="social-links">
-                    <a href="https://www.facebook.com/people/La-Matelote-Honfleur/61556094094829/" class="social-link" aria-label="Facebook de La Matelote" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                    </a>
-                    <a href="https://www.instagram.com/LAMATELOTEHONFLEUR/" class="social-link" aria-label="Instagram de La Matelote" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
-                    </a>
-                    <a href="https://wa.me/33679109266" class="social-link" aria-label="WhatsApp de La Matelote" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                    </a>
-                </div>
-                <a href="tel:0981287611" class="btn-appel">📞 Appeler</a>
-            </div>
-        </div>
-    </header>
+<!-- DÉBUT SAINT-SYLVESTRE (bandeau) -->
+<a class="syl-bandeau" href="#saint-sylvestre" data-sylvestre><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.6l3 6.9 7.5.7-5.7 4.9 1.7 7.3L12 17.5l-6.5 3.9 1.7-7.3L1.5 9.2l7.5-.7z"/></svg><span data-en="New Year’s Eve: our €69 menu" data-es="Nochevieja: menú a 69 €" data-it="San Silvestro: menù a 69 €" data-nl="Oudejaarsavond: menu voor € 69" data-de="Silvester: Menü für 69 €" data-kr="새해 전야 메뉴 €69 보기">Réveillon du 31&nbsp;décembre&nbsp;: menu à 69&nbsp;€ <i lang="en">· New&nbsp;Year’s&nbsp;Eve</i></span></a>
+<!-- FIN SAINT-SYLVESTRE (bandeau) -->
+<header class="entete">
+  <nav class="nav" data-aria="nav">
+    <a href="#menus" data-en="Set menus" data-es="Menús" data-it="Menù" data-nl="Menu’s" data-de="Menüs" data-kr="세트 메뉴">Menus</a>
+    <a href="#carte" data-en="Menu" data-es="Carta" data-it="Carta" data-nl="Kaart" data-de="Speisekarte" data-kr="메뉴">Carte</a>
+    <a href="#venir" data-en="Find us" data-es="Dónde estamos" data-it="Dove siamo" data-nl="Adres en route" data-de="Anfahrt" data-kr="오시는 길">Nous trouver</a>
+  </nav>
+  <a class="marque" href="#top" data-aria="accueil"><img src="fond-logo.png" alt="" width="195" height="197"><span lang="fr">La Matelote</span></a>
+  <div class="actions">
+    <button class="btn-langue" type="button" popovertarget="langues" data-aria="langue"><i class="drapeau d-fr"></i><b>FR</b></button>
+    <a class="btn btn-plein btn-tel" href="tel:+33981287611" data-aria="appeler"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4.2-2 1.5a12 12 0 0 0 5.7 5.7l1.5-2 4.2 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.700a2 2 0 0 1 2-2.200z"/></svg><span class="tel">09 81 28 76 11</span></a>
+  </div>
+</header>
 
-    <!-- SECTION HERO (ACCUEIL) -->
-    <section class="hero">
-        <div class="hero-image-wrap">
-            <img src="image_terrasse_port.jpg" alt="Terrasse de La Matelote face au port d'Honfleur" class="hero-img">
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <h2 data-en="Authenticity &amp; Freshness on the Harbour" data-es="Autenticidad y Frescura en el Puerto" data-it="Autenticità e Freschezza sul Porto" data-nl="Authenticiteit &amp; Frisheid aan de Haven" data-de="Authentizität &amp; Frische am Hafen" data-kr="항구의 진정성과 신선함">Authenticité & Fraîcheur sur le Port</h2>
-                <p data-en="Seafood restaurant with a terrace and upstairs dining room in the heart of Honfleur." data-es="Restaurante de pescado, con terraza y sala en el piso superior, en el corazón de Honfleur." data-it="Ristorante di pesce, con terrazza e sala al piano superiore, nel cuore di Honfleur." data-nl="Visrestaurant met terras en eetzaal op de verdieping, in het hart van Honfleur." data-de="Fischrestaurant mit Terrasse und Salon im Obergeschoss im Herzen von Honfleur." data-kr="옹플뢰르 중심가에 위치한 생선 요리 전문점, 테라스와 위층 홀을 갖추고 있습니다.">Restaurant de poissons, terrasse et salle à l'étage au cœur d'Honfleur.</p>
-                <a href="#contact" class="btn-primary" data-en="Book / Contact" data-es="Reservar / Contacto" data-it="Prenota / Contatti" data-nl="Reserveren / Contact" data-de="Reservieren / Kontakt" data-kr="예약 / 문의">Réserver / Contact</a>
-            </div>
-        </div>
-    </section>
+<div id="langues" popover class="langues" data-aria="langue" role="group">
+  <button type="button" data-lang="fr" lang="fr"><i class="drapeau d-fr"></i>Français</button>
+  <button type="button" data-lang="en" lang="en"><i class="drapeau d-en"></i>English</button>
+  <button type="button" data-lang="de" lang="de"><i class="drapeau d-de"></i>Deutsch</button>
+  <button type="button" data-lang="nl" lang="nl"><i class="drapeau d-nl"></i>Nederlands</button>
+  <button type="button" data-lang="es" lang="es"><i class="drapeau d-es"></i>Español</button>
+  <button type="button" data-lang="it" lang="it"><i class="drapeau d-it"></i>Italiano</button>
+  <button type="button" data-lang="kr" lang="ko"><i class="drapeau d-kr"></i>한국어</button>
+</div>
 
-    <!-- SECTION PRÉSENTATION & INTÉRIEUR -->
-    <section class="about container">
-        <div class="about-grid">
-            <div class="about-text">
-                <h2 data-en="Welcome to La Matelote" data-es="Bienvenidos a La Matelote" data-it="Benvenuti a La Matelote" data-nl="Welkom bij La Matelote" data-de="Willkommen bei La Matelote" data-kr="라 마틀로트에 오신 것을 환영합니다">Bienvenue à La Matelote</h2>
-                <p data-en="Enjoy a unique setting facing the harbour basins of Honfleur. Fresh products, homemade cooking and a warm welcome guaranteed, whether on the terrace facing the boats or in our cosy indoor dining room." data-es="Disfrute de un entorno único frente a las dársenas de Honfleur. Productos frescos, cocina casera y una cálida bienvenida garantizada, ya sea en la terraza frente a los barcos o en nuestra acogedora sala interior." data-it="Godetevi una cornice unica di fronte ai bacini di Honfleur. Prodotti freschi, cucina casalinga e calorosa accoglienza garantita, che siate in terrazza di fronte alle barche o nella nostra accogliente sala interna." data-nl="Geniet van een unieke setting aan de havenbekkens van Honfleur. Verse producten, huisgemaakte keuken en een warm onthaal gegarandeerd, of u nu op het terras voor de boten zit of in onze gezellige binnenzaal." data-de="Genießen Sie ein einzigartiges Ambiente direkt an den Hafenbecken von Honfleur. Frische Produkte, hausgemachte Küche und ein herzlicher Empfang garantiert, ob auf der Terrasse mit Blick auf die Boote oder in unserem gemütlichen Innenraum." data-kr="옹플뢰르 바생을 마주한 특별한 공간에서 즐거운 시간을 보내세요. 신선한 재료, 홈메이드 요리, 그리고 따뜻한 환대를 약속드립니다 — 배가 보이는 테라스에서든, 아늑한 실내 홀에서든 마찬가지입니다.">Profitez d'un cadre unique face aux bassins d'Honfleur. Produits frais, cuisine maison et accueil chaleureux garanti, que ce soit en terrasse face aux bateaux ou dans notre salle intérieure cosy.</p>
+<main>
+<button class="suggestion" type="button" hidden></button>
 
-                <!-- Bloc invitation réservation à l'étage -->
-                <div class="etage-notice">
-                    <h3 data-en="Book your table upstairs" data-es="Reserve su mesa en el piso superior" data-it="Prenotate il vostro tavolo al piano superiore" data-nl="Reserveer uw tafel op de verdieping" data-de="Reservieren Sie Ihren Tisch im Obergeschoss" data-kr="위층 테이블을 예약하세요">Réservez votre table à l'étage</h3>
-                    <p data-en="Don't hesitate to call us, <strong>no matter the size of your party</strong> — we accommodate groups of all sizes." data-es="No dude en llamarnos, <strong>sea cual sea el número de comensales</strong> — nos adaptamos a todos los grupos." data-it="Non esitate a chiamarci, <strong>qualunque sia il numero di ospiti</strong> — ci adattiamo a tutti i gruppi." data-nl="Aarzel niet om ons te bellen, <strong>ongeacht het aantal gasten</strong> — wij passen ons aan elke groep aan." data-de="Zögern Sie nicht, uns anzurufen, <strong>ganz gleich wie groß Ihre Gruppe ist</strong> — wir richten uns nach jeder Gruppengröße." data-kr="<strong>인원수에 상관없이</strong> 언제든 전화 주세요 — 어떤 규모의 그룹이든 맞춰드립니다.">N'hésitez pas à nous appeler, <strong>quel que soit le nombre de convives</strong> — nous nous adaptons à tous les groupes.</p>
-                </div>
-            </div>
-            <div class="about-image">
-                <img src="image_salle_matelote.jpg" alt="Salle intérieure du restaurant La Matelote">
-            </div>
-        </div>
-    </section>
+<section class="accueil">
+  <div class="accueil-texte">
+    <p class="etat" data-etat hidden><i></i><span></span></p>
+    <h1 data-en="Seafood restaurant, facing the old harbour" data-es="Restaurante de pescado, frente al puerto viejo" data-it="Ristorante di pesce, di fronte al porto vecchio" data-nl="Visrestaurant, aan de oude haven" data-de="Fischrestaurant, direkt am alten Hafen" data-kr="옛 항구를 마주한 생선 요리 전문점">Restaurant de poissons, face au Vieux Bassin</h1>
+    <p class="chapeau" data-en="On the heated quayside terrace, or in the upstairs dining room." data-es="En la terraza con calefacción junto al muelle, o en la sala del piso superior." data-it="Sulla terrazza riscaldata affacciata sulla banchina, o nella sala al piano superiore." data-nl="Op het verwarmde terras aan de kade, of in de eetzaal op de verdieping." data-de="Auf der beheizten Terrasse am Kai oder im Speisesaal im Obergeschoss." data-kr="부둣가의 난방 테라스 또는 위층 홀에서 즐기실 수 있습니다.">En terrasse chauffée au bord du quai, ou dans la salle à l’étage.</p>
+    <div class="boutons">
+      <a class="btn btn-plein" href="#carte" data-en="See the menu" data-es="Ver la carta" data-it="Scoprite la carta" data-nl="Bekijk de kaart" data-de="Zur Speisekarte" data-kr="메뉴 보기">Voir la carte</a>
+      <a class="btn btn-trait" href="#venir" data-en="Book a table" data-es="Reservar" data-it="Prenotate" data-nl="Reserveren" data-de="Reservieren" data-kr="예약하기">Réserver</a>
+    </div>
+    <a class="lien-menus" href="#menus" data-en="Set menus €25 to €39, kids&#x27; menu €13" data-es="Menús de 25 a 39 €, menú infantil 13 €" data-it="Menù da 25 a 39 €, menù bambini 13 €" data-nl="Menu’s van € 25 tot € 39, kindermenu € 13" data-de="Menüs von 25 bis 39 €, Kindermenü 13 €" data-kr="세트 메뉴 €25~39, 어린이 메뉴 €13">Menus de 25 à 39 €, menu enfant à 13 €</a>
+  </div>
+  <img class="accueil-photo" src="img/terrasse-1600.webp" srcset="img/terrasse-900.webp 900w, img/terrasse-1600.webp 1600w" sizes="(max-width: 940px) 100vw, 58vw" width="1600" height="1200" alt="Vue sur le Vieux Bassin de Honfleur et ses voiliers depuis une table de la terrasse" data-alt="terrasse" fetchpriority="high">
+</section>
+<div class="rayures" aria-hidden="true"></div>
 
-    <!-- SECTION CARTE -->
-    <section id="carte" class="carte-section">
-        <div class="carte-container">
-            <div class="carte-header">
-                <div class="carte-header-top">
-                    <button id="lang-toggle-de" class="lang-flag lang-flag-de" type="button" aria-pressed="false" aria-label="Speisekarte auf Deutsch anzeigen" title="Auf Deutsch anzeigen"></button>
-                    <button id="lang-toggle-nl" class="lang-flag lang-flag-nl" type="button" aria-pressed="false" aria-label="Bekijk de kaart in het Nederlands" title="Bekijk in het Nederlands"></button>
-                    <button id="lang-toggle-en" class="lang-flag lang-flag-en" type="button" aria-pressed="false" aria-label="Voir la carte en anglais" title="View in English"></button>
-                    <h2 data-en="Our Menu" data-es="Nuestra Carta" data-it="La Nostra Carta" data-nl="Onze Kaart" data-de="Unsere Speisekarte" data-kr="저희 메뉴">Notre Carte</h2>
-                    <button id="lang-toggle-es" class="lang-flag lang-flag-es" type="button" aria-pressed="false" aria-label="Ver la carta en español" title="Ver en español"></button>
-                    <button id="lang-toggle-it" class="lang-flag lang-flag-it" type="button" aria-pressed="false" aria-label="Vedere il menù in italiano" title="Vedi in italiano"></button>
-                    <button id="lang-toggle-kr" class="lang-flag lang-flag-kr" type="button" aria-pressed="false" aria-label="한국어로 메뉴 보기" title="한국어로 보기"></button>
-                </div>
-                <p class="sous-titre" data-en="Discover our fresh products and Norman specialities" data-es="Descubra nuestros productos frescos y especialidades normandas" data-it="Scoprite i nostri prodotti freschi e le specialità normanne" data-nl="Ontdek onze verse producten en Normandische specialiteiten" data-de="Entdecken Sie unsere frischen Produkte und normannischen Spezialitäten" data-kr="신선한 재료와 노르망디 특산 요리를 만나보세요">Découvrez nos produits frais et spécialités normandes</p>
-            </div>
+<section class="maison">
+  <figure class="g-photo">
+    <img src="img/matelote-1200.webp" srcset="img/matelote-720.webp 720w, img/matelote-1200.webp 1200w" sizes="(max-width: 940px) 100vw, 56vw" width="1200" height="1100" loading="lazy" alt="Matelote de poissons : saumon, bar et noix de Saint-Jacques" data-alt="matelote">
+    <figcaption><strong data-en="Fish matelote" data-es="Matelote de pescados" data-it="Matelote di pesce" data-nl="Vismatelote" data-de="Fisch-Matelote" data-kr="생선 마틀로트">Matelote de poissons</strong><span class="prix" data-p="28">28&nbsp;€</span><span data-en="salmon, sea bass, scallops, creamed leeks, crushed potatoes" data-es="salmón, lubina, vieiras, fondue de puerros, patatas machacadas" data-it="salmone, branzino, capesante, porri stufati, schiacciata di patate" data-nl="zalm, zeebaars, sint-jakobsschelpen, gestoofde prei, geplette aardappelen" data-de="Lachs, Wolfsbarsch, Jakobsmuscheln, geschmorter Lauch, Kartoffelstampf" data-kr="연어, 농어, 가리비, 대파 퐁뒤, 으깬 감자">saumon, bar, noix de Saint-Jacques, fondue de poireaux, écrasé de pommes de terre</span></figcaption>
+  </figure>
+  <div class="maison-texte"><h2 data-en="Welcome to La Matelote" data-es="Bienvenidos a La Matelote" data-it="Benvenuti a La Matelote" data-nl="Welkom bij La Matelote" data-de="Willkommen bei La Matelote" data-kr="라 마틀로트에 오신 것을 환영합니다">Bienvenue à La Matelote</h2><p data-en="Enjoy a unique setting facing Honfleur’s old harbour. Fresh ingredients, homemade cooking and a warm welcome guaranteed." data-es="Disfrute de un entorno único frente al puerto viejo de Honfleur. Productos frescos, cocina casera y una cálida bienvenida garantizados." data-it="Godetevi una cornice unica di fronte al porto vecchio di Honfleur. Prodotti freschi, cucina casalinga e calorosa accoglienza garantiti." data-nl="Geniet van een unieke setting aan de oude haven van Honfleur. Verse producten, huisgemaakte gerechten en een warm onthaal gegarandeerd." data-de="Genießen Sie ein einzigartiges Ambiente direkt am alten Hafen von Honfleur. Frische Produkte, hausgemachte Küche und ein herzlicher Empfang garantiert." data-kr="옹플뢰르의 옛 항구를 마주한 특별한 공간에서 즐거운 시간을 보내세요. 신선한 재료, 홈메이드 요리, 그리고 따뜻한 환대를 약속드립니다.">Profitez d’un cadre unique face au Vieux Bassin de Honfleur. Produits frais, cuisine maison et accueil chaleureux garantis.</p></div>
+  <figure class="p-photo p1">
+    <img src="img/profiterole-640.webp" srcset="img/profiterole-360.webp 360w, img/profiterole-640.webp 640w" sizes="(max-width: 940px) 50vw, 21vw" width="640" height="800" loading="lazy" alt="Profiterole garnie de glace, nappée de chocolat, avec chantilly" data-alt="profiterole">
+    <figcaption><strong data-en="Chef’s profiterole" data-es="Profiterol del chef" data-it="Profiterole dello chef" data-nl="Profiterole van de chef" data-de="Profiterole des Küchenchefs" data-kr="셰프의 프로피테롤">Profiterole du chef</strong><span class="prix" data-p="11">11&nbsp;€</span></figcaption>
+  </figure>
+  <figure class="p-photo p2">
+    <img src="img/choux-560.webp" srcset="img/choux-360.webp 360w, img/choux-560.webp 560w" sizes="(max-width: 940px) 50vw, 21vw" width="560" height="700" loading="lazy" alt="Choux craquelin dorés sur leur plaque" data-alt="choux">
+    <figcaption><strong data-en="Our choux buns, straight from the oven" data-es="Nuestros petits choux, recién horneados" data-it="I nostri bignè, appena sfornati" data-nl="Onze soesjes, vers uit de oven" data-de="Unsere Windbeutel, frisch aus dem Ofen" data-kr="갓 구운 슈">Nos choux, à la sortie du four</strong></figcaption>
+  </figure>
+</section>
 
-            <!-- CARTE (mise à jour novembre 2026 d'après la carte papier) -->
-            <div class="menu-grid">
-            <!-- 1. NOS ENTRÉES -->
-            <div class="menu-category cat-entrees">
-            <h3 data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채 요리">Nos entrées</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Norman crispy pastry &lt;small&gt;(andouille sausage, apple, camembert)&lt;/small&gt;" data-es="Crujiente normando &lt;small&gt;(andouille, manzana, camembert)&lt;/small&gt;" data-it="Croccante normanno &lt;small&gt;(andouille, mela, camembert)&lt;/small&gt;" data-nl="Normandisch krokantje &lt;small&gt;(andouille, appel, camembert)&lt;/small&gt;" data-de="Normannisches Knuspergebäck &lt;small&gt;(Andouille, Apfel, Camembert)&lt;/small&gt;" data-kr="노르망디식 크루스티앙 &lt;small&gt;(앙두이유 소시지, 사과, 카망베르 치즈)&lt;/small&gt;">Croustillant normand <small>(andouille, pomme, camembert)</small></span><span class="dish-price">12.50€</span></li>
-            <li><span class="dish-name" data-en="Fisherman&#x27;s platter &lt;small&gt;(2 oysters, whelks, shrimp)&lt;/small&gt;" data-es="Plato del pescador &lt;small&gt;(2 ostras, bocinas, gambas)&lt;/small&gt;" data-it="Piatto del pescatore &lt;small&gt;(2 ostriche, lumache di mare, gamberi)&lt;/small&gt;" data-nl="Vissersbord &lt;small&gt;(2 oesters, wulken, garnalen)&lt;/small&gt;" data-de="Fischerteller &lt;small&gt;(2 Austern, Wellhornschnecken, Garnelen)&lt;/small&gt;" data-kr="어부의 접시 &lt;small&gt;(굴 2개, 쇠고둥, 새우)&lt;/small&gt;">Assiette du pêcheur <small>(2 huîtres, bulots, crevettes)</small></span><span class="dish-price">14.50€</span></li>
-            <li><span class="dish-name" data-en="Salmon and citrus tartare, chive cream" data-es="Tartar de salmón y cítricos, crema de cebollino" data-it="Tartare di salmone e agrumi, crema all&#x27;erba cipollina" data-nl="Tartaar van zalm en citrus, bieslookroom" data-de="Lachs-Zitrus-Tatar, Schnittlauchcreme" data-kr="연어와 시트러스 타르타르, 차이브 크림">Tartare de saumon et agrumes, crème de ciboulette</span><span class="dish-price">12.50€</span></li>
-            <li><span class="dish-name" data-en="Fish soup, rouille and croutons" data-es="Sopa de pescado, rouille y picatostes" data-it="Zuppa di pesce, rouille e crostini" data-nl="Vissoep, rouille en croutons" data-de="Fischsuppe, Rouille und Croûtons" data-kr="생선 수프, 루이유와 크루통">Soupe de poisson, rouille et croûtons</span><span class="dish-price">12.50€</span></li>
-            <li><span class="dish-name" data-en="Soup of the moment" data-es="Sopa del momento" data-it="Zuppa del momento" data-nl="Soep van het moment" data-de="Suppe des Tages" data-kr="오늘의 수프">Soupe du moment</span><span class="dish-price">12.50€</span></li>
-            <li><span class="dish-name" data-en="Gizzard salad" data-es="Ensalada de mollejas" data-it="Insalata di ventrigli" data-nl="Salade met kippenmaagjes" data-de="Salat mit Geflügelmägen" data-kr="닭 모래집 샐러드">Salade de gésiers</span><span class="dish-price">12.50€</span></li>
-            <li><span class="dish-name" data-en="Beef carpaccio, parmesan shavings and olive oil" data-es="Carpaccio de ternera, virutas de parmesano y aceite de oliva" data-it="Carpaccio di manzo, scaglie di parmigiano e olio d&#x27;oliva" data-nl="Rundercarpaccio, Parmezaanschilfers en olijfolie" data-de="Rindercarpaccio, Parmesanspäne und Olivenöl" data-kr="소고기 카르파초, 파르메산 치즈와 올리브유">Carpaccio de bœuf, copeaux de parmesan et huile d'olive</span><span class="dish-price">14.50€</span></li>
-            <li><span class="dish-name" data-en="Mussels gratin with garlic butter" data-es="Mejillones gratinados con mantequilla de ajo" data-it="Cozze gratinate al burro all&#x27;aglio" data-nl="Gegratineerde mosselen met knoflookboter" data-de="Überbackene Muscheln mit Knoblauchbutter" data-kr="마늘 버터 홍합 그라탱">Moules gratinées au beurre d'ail</span><span class="dish-price">16.00€</span></li>
-            <li><span class="dish-name" data-en="Breaded camembert with blueberry jam, salad" data-es="Camembert empanado con mermelada de arándanos, ensalada" data-it="Camembert impanato con confettura di mirtilli, insalata" data-nl="Gepaneerde camembert met bosbessenjam, salade" data-de="Panierter Camembert mit Heidelbeermarmelade, Salat" data-kr="빵가루 입힌 카망베르와 블루베리 잼, 샐러드">Camembert pané et sa confiture de myrtilles, salade</span><span class="dish-price">16.50€</span></li>
-            <li><span class="dish-name" data-en="Chef&#x27;s foie gras with calvados, fig jam" data-es="Foie gras del chef al calvados, mermelada de higos" data-it="Foie gras dello chef al calvados, confettura di fichi" data-nl="Foie gras van de chef met calvados, vijgenjam" data-de="Foie gras des Küchenchefs mit Calvados, Feigenmarmelade" data-kr="칼바도스 셰프 푸아그라, 무화과 잼">Foie gras du chef au calvados, confiture de figues</span><span class="dish-price">16.50€</span></li>
-            </ul>
-            </div>
-            <!-- 2. NOS FRUITS DE MER -->
-            <div class="menu-category cat-fruitsdemer">
-            <h3 data-en="Seafood" data-es="Mariscos" data-it="Frutti di mare" data-nl="Zeevruchten" data-de="Meeresfrüchte" data-kr="해산물">Nos fruits de mer</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Our oysters &lt;small&gt;(6 / 9 / 12)&lt;/small&gt;" data-es="Nuestras ostras &lt;small&gt;(6 / 9 / 12)&lt;/small&gt;" data-it="Le nostre ostriche &lt;small&gt;(6 / 9 / 12)&lt;/small&gt;" data-nl="Onze oesters &lt;small&gt;(6 / 9 / 12)&lt;/small&gt;" data-de="Unsere Austern &lt;small&gt;(6 / 9 / 12)&lt;/small&gt;" data-kr="굴 &lt;small&gt;(6개 / 9개 / 12개)&lt;/small&gt;">Nos huîtres <small>(par 6 / par 9 / par 12)</small></span><span class="dish-price">14€ / 19€ / 24€</span></li>
-            <li><span class="dish-name" data-en="6 oysters gratin with champagne cream" data-es="6 ostras gratinadas con crema de champán" data-it="6 ostriche gratinate con crema di champagne" data-nl="6 gegratineerde oesters met champagneroom" data-de="6 überbackene Austern mit Champagnersahne" data-kr="샴페인 크림 그라탱 굴 6개">6 huîtres gratinées à la crème de champagne</span><span class="dish-price">16.50€</span></li>
-            <li><span class="dish-name" data-en="Plate of 12 whelks" data-es="Plato de 12 bocinas" data-it="Piatto di 12 lumache di mare" data-nl="Bord met 12 wulken" data-de="Teller mit 12 Wellhornschnecken" data-kr="쇠고둥 12개 접시">Assiette de 12 bulots</span><span class="dish-price">13.50€</span></li>
-            <li><span class="dish-name" data-en="Plate of 12 shrimp" data-es="Plato de 12 gambas" data-it="Piatto di 12 gamberi" data-nl="Bord met 12 garnalen" data-de="Teller mit 12 Garnelen" data-kr="새우 12마리 접시">Assiette de 12 crevettes</span><span class="dish-price">13.50€</span></li>
-            <li><span class="dish-name" data-en="Fisherman&#x27;s platter &lt;small&gt;(2 oysters, whelks, shrimp)&lt;/small&gt;" data-es="Plato del pescador &lt;small&gt;(2 ostras, bocinas, gambas)&lt;/small&gt;" data-it="Piatto del pescatore &lt;small&gt;(2 ostriche, lumache di mare, gamberi)&lt;/small&gt;" data-nl="Vissersbord &lt;small&gt;(2 oesters, wulken, garnalen)&lt;/small&gt;" data-de="Fischerteller &lt;small&gt;(2 Austern, Wellhornschnecken, Garnelen)&lt;/small&gt;" data-kr="어부의 접시 &lt;small&gt;(굴 2개, 쇠고둥, 새우)&lt;/small&gt;">Assiette du pêcheur <small>(2 huîtres, bulots, crevettes)</small></span><span class="dish-price">14.50€</span></li>
-            <li><span class="dish-name" data-en="Fresh seafood platter &lt;small&gt;(6 oysters, 8 whelks, 8 shrimp)&lt;/small&gt;" data-es="Plato frescura &lt;small&gt;(6 ostras, 8 bocinas, 8 gambas)&lt;/small&gt;" data-it="Piatto freschezza &lt;small&gt;(6 ostriche, 8 lumache di mare, 8 gamberi)&lt;/small&gt;" data-nl="Frisheidsbord &lt;small&gt;(6 oesters, 8 wulken, 8 garnalen)&lt;/small&gt;" data-de="Frische-Teller &lt;small&gt;(6 Austern, 8 Wellhornschnecken, 8 Garnelen)&lt;/small&gt;" data-kr="신선함의 접시 &lt;small&gt;(굴 6개, 쇠고둥 8개, 새우 8마리)&lt;/small&gt;">Assiette fraîcheur <small>(6 huîtres, 8 bulots, 8 crevettes)</small></span><span class="dish-price">27.00€</span></li>
-            </ul>
-            </div>
-            <!-- 3. NOS BURGERS -->
-            <div class="menu-category cat-burgers">
-            <h3 data-en="Burgers" data-es="Hamburguesas" data-it="Hamburger" data-nl="Burgers" data-de="Burger" data-kr="버거">Nos burgers</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Norman &lt;small&gt;(beef patty, camembert, lettuce, tomato, onion)&lt;/small&gt;" data-es="Normando &lt;small&gt;(carne picada, camembert, lechuga, tomate, cebolla)&lt;/small&gt;" data-it="Normanno &lt;small&gt;(hamburger di manzo, camembert, insalata, pomodoro, cipolla)&lt;/small&gt;" data-nl="Normandisch &lt;small&gt;(rundvleesburger, camembert, sla, tomaat, ui)&lt;/small&gt;" data-de="Normannisch &lt;small&gt;(Rindfleisch-Patty, Camembert, Salat, Tomate, Zwiebel)&lt;/small&gt;" data-kr="노르망디 &lt;small&gt;(소고기 패티, 카망베르, 양상추, 토마토, 양파)&lt;/small&gt;">Normand <small>(steak haché, camembert, salade, tomate, oignon)</small></span><span class="dish-price">18.50€</span></li>
-            <li><span class="dish-name" data-en="Chicken &lt;small&gt;(breaded chicken, lettuce, tomato, onion)&lt;/small&gt;" data-es="Chicken &lt;small&gt;(pollo empanado, lechuga, tomate, cebolla)&lt;/small&gt;" data-it="Chicken &lt;small&gt;(pollo impanato, insalata, pomodoro, cipolla)&lt;/small&gt;" data-nl="Chicken &lt;small&gt;(gepaneerde kip, sla, tomaat, ui)&lt;/small&gt;" data-de="Chicken &lt;small&gt;(paniertes Hähnchen, Salat, Tomate, Zwiebel)&lt;/small&gt;" data-kr="치킨 &lt;small&gt;(빵가루 입힌 닭고기, 양상추, 토마토, 양파)&lt;/small&gt;">Chicken <small>(poulet pané, salade, tomate, oignon)</small></span><span class="dish-price">18.50€</span></li>
-            <li><span class="dish-name" data-en="Veggie &lt;small&gt;(plant-based patty, camembert, lettuce, tomato, onion)&lt;/small&gt;" data-es="Veggie &lt;small&gt;(hamburguesa vegetal, camembert, lechuga, tomate, cebolla)&lt;/small&gt;" data-it="Veggie &lt;small&gt;(burger vegetale, camembert, insalata, pomodoro, cipolla)&lt;/small&gt;" data-nl="Veggie &lt;small&gt;(plantaardige burger, camembert, sla, tomaat, ui)&lt;/small&gt;" data-de="Veggie &lt;small&gt;(pflanzliches Patty, Camembert, Salat, Tomate, Zwiebel)&lt;/small&gt;" data-kr="베지 &lt;small&gt;(식물성 패티, 카망베르, 양상추, 토마토, 양파)&lt;/small&gt;">Veggie <small>(steak végétal, camembert, salade, tomate, oignon)</small></span><span class="dish-price">18.50€</span></li>
-            <li><span class="dish-name" data-en="Rossini &lt;small&gt;(beef patty, foie gras, camembert, lettuce, tomato, onion)&lt;/small&gt;" data-es="Rossini &lt;small&gt;(carne picada, foie gras, camembert, lechuga, tomate, cebolla)&lt;/small&gt;" data-it="Rossini &lt;small&gt;(hamburger di manzo, foie gras, camembert, insalata, pomodoro, cipolla)&lt;/small&gt;" data-nl="Rossini &lt;small&gt;(rundvleesburger, foie gras, camembert, sla, tomaat, ui)&lt;/small&gt;" data-de="Rossini &lt;small&gt;(Rindfleisch-Patty, Foie gras, Camembert, Salat, Tomate, Zwiebel)&lt;/small&gt;" data-kr="로시니 &lt;small&gt;(소고기 패티, 푸아그라, 카망베르, 양상추, 토마토, 양파)&lt;/small&gt;">Rossini <small>(steak haché, foie gras, camembert, salade, tomate, oignon)</small></span><span class="dish-price">24.50€</span></li>
-            </ul>
-            </div>
-            <!-- 4. NOS GALETTES & SALADES -->
-            <div class="menu-category cat-galettes">
-            <h3 data-en="Buckwheat Pancakes &amp; Salads" data-es="Galettes y Ensaladas" data-it="Galettes e Insalate" data-nl="Galettes &amp; Salades" data-de="Galettes &amp; Salate" data-kr="갈레트 &amp; 샐러드">Nos galettes & salades</h3>
-            <h4 class="menu-subcategory-title" data-en="Buckwheat Pancakes" data-es="Galettes (trigo sarraceno)" data-it="Galettes (grano saraceno)" data-nl="Galettes (boekweit)" data-de="Galettes (Buchweizen)" data-kr="갈레트 (메밀전병)">Nos galettes</h4>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Complète &lt;small&gt;(ham, egg, cheese)&lt;/small&gt;" data-es="Complète &lt;small&gt;(jamón, huevo, queso)&lt;/small&gt;" data-it="Complète &lt;small&gt;(prosciutto, uovo, formaggio)&lt;/small&gt;" data-nl="Complète &lt;small&gt;(ham, ei, kaas)&lt;/small&gt;" data-de="Complète &lt;small&gt;(Schinken, Ei, Käse)&lt;/small&gt;" data-kr="콩플레트 &lt;small&gt;(햄, 달걀, 치즈)&lt;/small&gt;">Complète <small>(jambon, œuf, fromage)</small></span><span class="dish-price">14.00€</span></li>
-            <li><span class="dish-name" data-en="Normande &lt;small&gt;(andouille sausage, camembert, cream)&lt;/small&gt;" data-es="Normande &lt;small&gt;(andouille, camembert, nata)&lt;/small&gt;" data-it="Normande &lt;small&gt;(andouille, camembert, panna)&lt;/small&gt;" data-nl="Normande &lt;small&gt;(andouille, camembert, room)&lt;/small&gt;" data-de="Normande &lt;small&gt;(Andouille, Camembert, Sahne)&lt;/small&gt;" data-kr="노르망드 &lt;small&gt;(앙두이유 소시지, 카망베르, 크림)&lt;/small&gt;">Normande <small>(andouille, camembert, crème)</small></span><span class="dish-price">16.00€</span></li>
-            <li><span class="dish-name" data-en="Veggie &lt;small&gt;(creamed leeks, seasonal vegetables)&lt;/small&gt;" data-es="Veggie &lt;small&gt;(fondue de puerros, verduras de temporada)&lt;/small&gt;" data-it="Veggie &lt;small&gt;(porri stufati, verdure di stagione)&lt;/small&gt;" data-nl="Veggie &lt;small&gt;(gestoofde prei, seizoensgroenten)&lt;/small&gt;" data-de="Veggie &lt;small&gt;(geschmorter Lauch, Gemüse der Saison)&lt;/small&gt;" data-kr="베지 &lt;small&gt;(대파 퐁뒤, 제철 채소)&lt;/small&gt;">Veggie <small>(fondue de poireaux, légumes de saison)</small></span><span class="dish-price">16.00€</span></li>
-            <li><span class="dish-name" data-en="Honfleuraise &lt;small&gt;(scallops, creamed leeks, cream)&lt;/small&gt;" data-es="Honfleuraise &lt;small&gt;(vieiras, fondue de puerros, nata)&lt;/small&gt;" data-it="Honfleuraise &lt;small&gt;(capesante, porri stufati, panna)&lt;/small&gt;" data-nl="Honfleuraise &lt;small&gt;(sint-jakobsschelpen, gestoofde prei, room)&lt;/small&gt;" data-de="Honfleuraise &lt;small&gt;(Jakobsmuscheln, geschmorter Lauch, Sahne)&lt;/small&gt;" data-kr="옹플뢰르식 &lt;small&gt;(가리비, 대파 퐁뒤, 크림)&lt;/small&gt;">Honfleuraise <small>(noix de Saint-Jacques, fondue de poireaux, crème)</small></span><span class="dish-price">21.00€</span></li>
-            </ul>
-            <h4 class="menu-subcategory-title" data-en="Salads" data-es="Ensaladas" data-it="Insalate" data-nl="Salades" data-de="Salate" data-kr="샐러드">Nos salades</h4>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Caesar&lt;br&gt;&lt;small&gt;breaded chicken, tomatoes, parmesan shavings, Caesar dressing&lt;/small&gt;" data-es="César&lt;br&gt;&lt;small&gt;pollo empanado, tomates, virutas de parmesano, salsa César&lt;/small&gt;" data-it="Caesar&lt;br&gt;&lt;small&gt;pollo impanato, pomodori, scaglie di parmigiano, salsa Caesar&lt;/small&gt;" data-nl="Caesar&lt;br&gt;&lt;small&gt;gepaneerde kip, tomaten, Parmezaanschilfers, caesardressing&lt;/small&gt;" data-de="Caesar&lt;br&gt;&lt;small&gt;panierte Hähnchenbrust, Tomaten, Parmesanspäne, Caesar-Dressing&lt;/small&gt;" data-kr="시저&lt;br&gt;&lt;small&gt;빵가루 입힌 닭고기, 토마토, 파르메산 치즈, 시저 드레싱&lt;/small&gt;">César<br><small>poulet pané, tomates, copeaux de parmesan, sauce César</small></span><span class="dish-price">16.50€</span></li>
-            <li><span class="dish-name" data-en="Veggie&lt;br&gt;&lt;small&gt;bell pepper, grated carrots, tomatoes&lt;/small&gt;" data-es="Veggie&lt;br&gt;&lt;small&gt;pimiento, zanahoria rallada, tomates&lt;/small&gt;" data-it="Veggie&lt;br&gt;&lt;small&gt;peperone, carote grattugiate, pomodori&lt;/small&gt;" data-nl="Veggie&lt;br&gt;&lt;small&gt;paprika, geraspte wortel, tomaten&lt;/small&gt;" data-de="Veggie&lt;br&gt;&lt;small&gt;Paprika, geraspelte Karotten, Tomaten&lt;/small&gt;" data-kr="베지&lt;br&gt;&lt;small&gt;파프리카, 채 썬 당근, 토마토&lt;/small&gt;">Veggie<br><small>poivron, carottes râpées, tomates</small></span><span class="dish-price">16.00€</span></li>
-            <li><span class="dish-name" data-en="Matelote&lt;br&gt;&lt;small&gt;shrimp, salmon, grated carrots&lt;/small&gt;" data-es="Matelote&lt;br&gt;&lt;small&gt;gambas, salmón, zanahoria rallada&lt;/small&gt;" data-it="Matelote&lt;br&gt;&lt;small&gt;gamberi, salmone, carote grattugiate&lt;/small&gt;" data-nl="Matelote&lt;br&gt;&lt;small&gt;garnalen, zalm, geraspte wortel&lt;/small&gt;" data-de="Matelote&lt;br&gt;&lt;small&gt;Garnelen, Lachs, geraspelte Karotten&lt;/small&gt;" data-kr="마틀로트&lt;br&gt;&lt;small&gt;새우, 연어, 채 썬 당근&lt;/small&gt;">Matelote<br><small>crevettes, saumon, carottes râpées</small></span><span class="dish-price">21.00€</span></li>
-            </ul>
-            </div>
-            <!-- 5. NOS PLATS -->
-            <div class="menu-category cat-plats">
-            <h3 data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Nos plats</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Mussels and fries &lt;small&gt;(marinière, cream, camembert, roquefort or chorizo)&lt;/small&gt;" data-es="Mejillones con patatas fritas &lt;small&gt;(marinera, nata, camembert, roquefort o chorizo)&lt;/small&gt;" data-it="Cozze e patatine &lt;small&gt;(alla marinara, panna, camembert, roquefort o chorizo)&lt;/small&gt;" data-nl="Mosselen met friet &lt;small&gt;(marinière, room, camembert, roquefort of chorizo)&lt;/small&gt;" data-de="Muscheln mit Pommes &lt;small&gt;(Marinière, Sahne, Camembert, Roquefort oder Chorizo)&lt;/small&gt;" data-kr="홍합과 감자튀김 &lt;small&gt;(마리니에르, 크림, 카망베르, 로크포르 또는 초리소)&lt;/small&gt;">Moules, frites <small>(marinière, crème, camembert, roquefort ou chorizo)</small></span><span class="dish-price">16.50€</span></li>
-            <li><span class="dish-name" data-en="Fish &amp; chips" data-es="Fish &amp; chips" data-it="Fish &amp; chips" data-nl="Fish &amp; chips" data-de="Fish &amp; Chips" data-kr="피시 앤 칩스">Fish & chips</span><span class="dish-price">16.50€</span></li>
-            <li><span class="dish-name" data-en="Fish brandade, salad" data-es="Brandada de pescado, ensalada" data-it="Brandade di pesce, insalata" data-nl="Visbrandade, salade" data-de="Fisch-Brandade, Salat" data-kr="생선 브랑다드, 샐러드">Brandade de poisson, salade</span><span class="dish-price">21.00€</span></li>
-            <li><span class="dish-name" data-en="Salmon linguine, cream sauce" data-es="Linguine con salmón, salsa de nata" data-it="Linguine al salmone, salsa alla panna" data-nl="Linguine met zalm, roomsaus" data-de="Linguine mit Lachs, Sahnesauce" data-kr="연어 링귀니, 크림 소스">Linguine au saumon, sauce crème</span><span class="dish-price">21.00€</span></li>
-            <li><span class="dish-name" data-en="Butcher&#x27;s cut, pepper sauce, fries" data-es="Pieza del carnicero, salsa de pimienta, patatas fritas" data-it="Taglio del macellaio, salsa al pepe, patatine" data-nl="Stuk van de slager, pepersaus, friet" data-de="Stück vom Metzger, Pfeffersauce, Pommes" data-kr="정육점 특선 부위, 후추 소스, 감자튀김">Pièce du boucher, sauce au poivre, frites</span><span class="dish-price">21.00€</span></li>
-            <li><span class="dish-name" data-en="Norman-style glazed chicken fillet, linguine" data-es="Filete de pollo laqueado a la normanda, linguine" data-it="Filetto di pollo laccato alla normanna, linguine" data-nl="Gelakte kipfilet op Normandische wijze, linguine" data-de="Glasiertes Hähnchenfilet nach normannischer Art, Linguine" data-kr="노르망디식 윤기 나는 닭가슴살, 링귀니">Filet de poulet laqué à la normande, linguine</span><span class="dish-price">21.00€</span></li>
-            <li><span class="dish-name" data-en="Sea bass fillet with fennel, crushed potatoes" data-es="Filete de lubina con hinojo, patatas machacadas" data-it="Filetto di branzino al finocchio, schiacciata di patate" data-nl="Zeebaarsfilet met venkel, geplette aardappelen" data-de="Wolfsbarschfilet mit Fenchel, Kartoffelstampf" data-kr="펜넬을 곁들인 농어 필레, 으깬 감자">Filet de bar au fenouil, écrasé de pommes de terre</span><span class="dish-price">27.00€</span></li>
-            <li><span class="dish-name" data-en="Lamb shank, honey and rosemary, crushed potatoes" data-es="Codillo de cordero con miel y romero, patatas machacadas" data-it="Stinco d&#x27;agnello con miele e rosmarino, schiacciata di patate" data-nl="Lamsschenkel met honing en rozemarijn, geplette aardappelen" data-de="Lammhaxe mit Honig und Rosmarin, Kartoffelstampf" data-kr="꿀과 로즈마리 양 정강이살, 으깬 감자">Souris d'agneau, miel et romarin, écrasé de pommes de terre</span><span class="dish-price">27.00€</span></li>
-            <li><span class="dish-name" data-en="Ribeye steak, pepper sauce, fries and salad" data-es="Entrecot, salsa de pimienta, patatas fritas y ensalada" data-it="Entrecôte, salsa al pepe, patatine e insalata" data-nl="Entrecote, pepersaus, friet en salade" data-de="Entrecôte, Pfeffersauce, Pommes und Salat" data-kr="앙트레코트, 후추 소스, 감자튀김과 샐러드">Entrecôte, sauce au poivre, frites et salade</span><span class="dish-price">27.00€</span></li>
-            <li><span class="dish-name" data-en="Fish matelote &lt;small&gt;(salmon, sea bass, scallops, creamed leeks, crushed potatoes)&lt;/small&gt;" data-es="Matelote de pescados &lt;small&gt;(salmón, lubina, vieiras, fondue de puerros, patatas machacadas)&lt;/small&gt;" data-it="Matelote di pesce &lt;small&gt;(salmone, branzino, capesante, porri stufati, schiacciata di patate)&lt;/small&gt;" data-nl="Vismatelote &lt;small&gt;(zalm, zeebaars, sint-jakobsschelpen, gestoofde prei, geplette aardappelen)&lt;/small&gt;" data-de="Fisch-Matelote &lt;small&gt;(Lachs, Wolfsbarsch, Jakobsmuscheln, geschmorter Lauch, Kartoffelstampf)&lt;/small&gt;" data-kr="생선 마틀로트 &lt;small&gt;(연어, 농어, 가리비, 대파 퐁뒤, 으깬 감자)&lt;/small&gt;">Matelote de poissons <small>(saumon, bar, noix de Saint-Jacques, fondue de poireaux, écrasé de pommes de terre)</small></span><span class="dish-price">28.00€</span></li>
-            <li><span class="dish-name" data-en="Pan-fried scallops, risotto and seasonal vegetables" data-es="Salteado de vieiras, risotto y verduras de temporada" data-it="Capesante in padella, risotto e verdure di stagione" data-nl="Gebakken sint-jakobsschelpen, risotto en seizoensgroenten" data-de="Gebratene Jakobsmuscheln, Risotto und Gemüse der Saison" data-kr="가리비 팬 구이, 리소토와 제철 채소">Poêlée de Saint-Jacques, risotto et légumes de saison</span><span class="dish-price">28.00€</span></li>
-            <li><span class="dish-name" data-en="Mini-chef&#x27;s &quot;Crevette cocorico&quot; &lt;small&gt;(chicken ballotine stuffed with pan-fried shrimp, risotto and meat jus)&lt;/small&gt;" data-es="&quot;Crevette cocorico&quot; del mini chef &lt;small&gt;(balotina de ave rellena de gambas salteadas, risotto y jugo de carne)&lt;/small&gt;" data-it="&quot;Crevette cocorico&quot; del mini chef &lt;small&gt;(ballottina di pollo farcita di gamberi saltati, risotto e fondo di carne)&lt;/small&gt;" data-nl="&quot;Crevette cocorico&quot; van de mini-chef &lt;small&gt;(kipballotine gevuld met gebakken garnalen, risotto en vleesjus)&lt;/small&gt;" data-de="&quot;Crevette cocorico&quot; des Mini-Kochs &lt;small&gt;(Hähnchen-Ballotine mit gebratenen Garnelen gefüllt, Risotto und Fleischjus)&lt;/small&gt;" data-kr="꼬마 셰프의 &#x27;크레베트 코코리코&#x27; &lt;small&gt;(새우를 채운 닭고기 발로틴, 리소토와 육즙 소스)&lt;/small&gt;">Crevette cocorico du mini-chef <small>(ballotine de volaille farcie aux crevettes poêlées, risotto et jus de viande)</small></span><span class="dish-price">28.00€</span></li>
-            </ul>
-            </div>
-            </div>
-            <!-- SUITE DE LA CARTE : DESSERTS, COUPES GLACÉES ET CRÊPES -->
-            <div class="menu-grid" style="margin-top: 40px;">
-            <div class="menu-category cat-desserts">
-            <h3 data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Nos desserts</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Plate of 3 Norman cheeses" data-es="Plato de 3 quesos normandos" data-it="Piatto di 3 formaggi normanni" data-nl="Bord met 3 Normandische kazen" data-de="Teller mit 3 normannischen Käsesorten" data-kr="노르망디 치즈 3종 접시">Assiette de 3 fromages normands</span><span class="dish-price">9.00€</span></li>
-            <li><span class="dish-name" data-en="Brioche French toast, salted butter caramel and vanilla ice cream" data-es="Brioche perdida, caramelo de mantequilla salada y helado de vainilla" data-it="Brioche perduta, caramello al burro salato e gelato alla vaniglia" data-nl="Briochewentelteefje, gezouten boterkaramel en vanille-ijs" data-de="Brioche-Arme-Ritter, Salzbutterkaramell und Vanilleeis" data-kr="브리오슈 프렌치토스트, 솔티드 버터 캐러멜과 바닐라 아이스크림">Brioche perdue, caramel beurre salé et glace vanille</span><span class="dish-price">9.00€</span></li>
-            <li><span class="dish-name" data-en="Chocolate mousse" data-es="Mousse de chocolate" data-it="Mousse al cioccolato" data-nl="Chocolademousse" data-de="Schokoladenmousse" data-kr="초콜릿 무스">Mousse au chocolat</span><span class="dish-price">9.00€</span></li>
-            <li><span class="dish-name" data-en="Crème brûlée" data-es="Crème brûlée" data-it="Crème brûlée" data-nl="Crème brûlée" data-de="Crème brûlée" data-kr="크렘 브륄레">Crème brûlée</span><span class="dish-price">9.00€</span></li>
-            <li><span class="dish-name" data-en="Chef&#x27;s profiterole" data-es="Profiterol del chef" data-it="Profiterole dello chef" data-nl="Profiterole van de chef" data-de="Profiterole des Küchenchefs" data-kr="셰프의 프로피테롤">Profiterole du chef</span><span class="dish-price">11.00€</span></li>
-            <li><span class="dish-name" data-en="Coffee with mini desserts" data-es="Café con mini postres" data-it="Caffè con mini dessert" data-nl="Koffie met mini-desserts" data-de="Kaffee mit Mini-Desserts" data-kr="커피와 미니 디저트">Café gourmand</span><span class="dish-price">11.00€</span></li>
-            </ul>
-            </div>
-            <div class="menu-category cat-coupes">
-            <h3 data-en="Ice Cream Sundaes" data-es="Copas heladas" data-it="Coppe gelato" data-nl="IJscoupes" data-de="Eisbecher" data-kr="아이스크림 쿠프">Nos coupes glacées</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Dame blanche &lt;small&gt;(vanilla ice cream, chocolate sauce, whipped cream)&lt;/small&gt;" data-es="Dame blanche &lt;small&gt;(helado de vainilla, salsa de chocolate, nata montada)&lt;/small&gt;" data-it="Dame blanche &lt;small&gt;(gelato alla vaniglia, salsa al cioccolato, panna montata)&lt;/small&gt;" data-nl="Dame blanche &lt;small&gt;(vanille-ijs, chocoladesaus, slagroom)&lt;/small&gt;" data-de="Dame blanche &lt;small&gt;(Vanilleeis, Schokoladensauce, Schlagsahne)&lt;/small&gt;" data-kr="담 블랑슈 &lt;small&gt;(바닐라 아이스크림, 초콜릿 소스, 휘핑크림)&lt;/small&gt;">Dame blanche <small>(glace vanille, sauce chocolat, crème fouettée)</small></span><span class="dish-price">10.00€</span></li>
-            <li><span class="dish-name" data-en="Chocolate liégeois &lt;small&gt;(chocolate ice cream, chocolate sauce, whipped cream)&lt;/small&gt;" data-es="Chocolate liégeois &lt;small&gt;(helado de chocolate, salsa de chocolate, nata montada)&lt;/small&gt;" data-it="Cioccolato liégeois &lt;small&gt;(gelato al cioccolato, salsa al cioccolato, panna montata)&lt;/small&gt;" data-nl="Chocolade liégeois &lt;small&gt;(chocolade-ijs, chocoladesaus, slagroom)&lt;/small&gt;" data-de="Schokolade liégeois &lt;small&gt;(Schokoladeneis, Schokoladensauce, Schlagsahne)&lt;/small&gt;" data-kr="쇼콜라 리에주아 &lt;small&gt;(초콜릿 아이스크림, 초콜릿 소스, 휘핑크림)&lt;/small&gt;">Chocolat liégeois <small>(glace chocolat, sauce chocolat, crème fouettée)</small></span><span class="dish-price">10.00€</span></li>
-            <li><span class="dish-name" data-en="Caramel liégeois &lt;small&gt;(caramel ice cream, caramel sauce, whipped cream)&lt;/small&gt;" data-es="Caramelo liégeois &lt;small&gt;(helado de caramelo, salsa de caramelo, nata montada)&lt;/small&gt;" data-it="Caramello liégeois &lt;small&gt;(gelato al caramello, salsa al caramello, panna montata)&lt;/small&gt;" data-nl="Karamel liégeois &lt;small&gt;(karamelijs, karamelsaus, slagroom)&lt;/small&gt;" data-de="Karamell liégeois &lt;small&gt;(Karamelleis, Karamellsauce, Schlagsahne)&lt;/small&gt;" data-kr="캐러멜 리에주아 &lt;small&gt;(캐러멜 아이스크림, 캐러멜 소스, 휘핑크림)&lt;/small&gt;">Caramel liégeois <small>(glace caramel, sauce caramel, crème fouettée)</small></span><span class="dish-price">10.00€</span></li>
-            <li><span class="dish-name" data-en="Coffee liégeois &lt;small&gt;(coffee ice cream, coffee, whipped cream)&lt;/small&gt;" data-es="Café liégeois &lt;small&gt;(helado de café, café, nata montada)&lt;/small&gt;" data-it="Caffè liégeois &lt;small&gt;(gelato al caffè, caffè, panna montata)&lt;/small&gt;" data-nl="Koffie liégeois &lt;small&gt;(koffie-ijs, koffie, slagroom)&lt;/small&gt;" data-de="Kaffee liégeois &lt;small&gt;(Kaffeeeis, Kaffee, Schlagsahne)&lt;/small&gt;" data-kr="카페 리에주아 &lt;small&gt;(커피 아이스크림, 커피, 휘핑크림)&lt;/small&gt;">Café liégeois <small>(glace café, café, crème fouettée)</small></span><span class="dish-price">10.00€</span></li>
-            <li><span class="dish-name" data-en="Colonel &lt;small&gt;(lemon ice cream, vodka)&lt;/small&gt;" data-es="Colonel &lt;small&gt;(helado de limón, vodka)&lt;/small&gt;" data-it="Colonel &lt;small&gt;(gelato al limone, vodka)&lt;/small&gt;" data-nl="Colonel &lt;small&gt;(citroenijs, wodka)&lt;/small&gt;" data-de="Colonel &lt;small&gt;(Zitroneneis, Wodka)&lt;/small&gt;" data-kr="콜로넬 &lt;small&gt;(레몬 아이스크림, 보드카)&lt;/small&gt;">Colonel <small>(glace citron, vodka)</small></span><span class="dish-price">11.00€</span></li>
-            <li><span class="dish-name" data-en="Normande &lt;small&gt;(apple ice cream, calvados)&lt;/small&gt;" data-es="Normande &lt;small&gt;(helado de manzana, calvados)&lt;/small&gt;" data-it="Normande &lt;small&gt;(gelato alla mela, calvados)&lt;/small&gt;" data-nl="Normande &lt;small&gt;(appelijs, calvados)&lt;/small&gt;" data-de="Normande &lt;small&gt;(Apfeleis, Calvados)&lt;/small&gt;" data-kr="노르망드 &lt;small&gt;(사과 아이스크림, 칼바도스)&lt;/small&gt;">Normande <small>(glace pomme, calvados)</small></span><span class="dish-price">11.00€</span></li>
-            <li><span class="dish-name" data-en="1 scoop / 2 scoops / 3 scoops&lt;br&gt;&lt;small&gt;vanilla, chocolate, caramel, coffee, strawberry, apple, lemon&lt;/small&gt;" data-es="1 bola / 2 bolas / 3 bolas&lt;br&gt;&lt;small&gt;vainilla, chocolate, caramelo, café, fresa, manzana, limón&lt;/small&gt;" data-it="1 pallina / 2 palline / 3 palline&lt;br&gt;&lt;small&gt;vaniglia, cioccolato, caramello, caffè, fragola, mela, limone&lt;/small&gt;" data-nl="1 bol / 2 bollen / 3 bollen&lt;br&gt;&lt;small&gt;vanille, chocolade, karamel, koffie, aardbei, appel, citroen&lt;/small&gt;" data-de="1 Kugel / 2 Kugeln / 3 Kugeln&lt;br&gt;&lt;small&gt;Vanille, Schokolade, Karamell, Kaffee, Erdbeere, Apfel, Zitrone&lt;/small&gt;" data-kr="1스쿱 / 2스쿱 / 3스쿱&lt;br&gt;&lt;small&gt;바닐라, 초콜릿, 캐러멜, 커피, 딸기, 사과, 레몬&lt;/small&gt;">1 boule / 2 boules / 3 boules<br><small>vanille, chocolat, caramel, café, fraise, pomme, citron</small></span><span class="dish-price">3.20€ / 5.50€ / 8.00€</span></li>
-            </ul>
-            </div>
-            <div class="menu-category menu-category-full cat-crepes">
-            <h3 data-en="Homemade Crêpes" data-es="Crêpes caseras" data-it="Crêpes fatte in casa" data-nl="Huisgemaakte crêpes" data-de="Hausgemachte Crêpes" data-kr="수제 크레프">Nos crêpes maison</h3>
-            <ul class="menu-list">
-            <li><span class="dish-name" data-en="Plain or sugar" data-es="Natural o con azúcar" data-it="Naturale o con zucchero" data-nl="Naturel of met suiker" data-de="Pur oder mit Zucker" data-kr="플레인 또는 설탕">Nature ou sucre</span><span class="dish-price">5.00€</span></li>
-            <li><span class="dish-name" data-en="Butter and sugar, or lemon" data-es="Mantequilla y azúcar, o limón" data-it="Burro e zucchero, o limone" data-nl="Boter en suiker, of citroen" data-de="Butter und Zucker, oder Zitrone" data-kr="버터 설탕 또는 레몬">Beurre sucre ou citron</span><span class="dish-price">5.50€</span></li>
-            <li><span class="dish-name" data-en="Homemade chocolate / Homemade salted butter caramel / Nutella / Jam" data-es="Chocolate casero / Caramelo de mantequilla salada casero / Nutella / Mermelada" data-it="Cioccolato fatto in casa / Caramello al burro salato fatto in casa / Nutella / Confettura" data-nl="Huisgemaakte chocolade / Huisgemaakte gezouten boterkaramel / Nutella / Jam" data-de="Hausgemachte Schokolade / Hausgemachtes Salzbutterkaramell / Nutella / Marmelade" data-kr="수제 초콜릿 / 수제 솔티드 버터 캐러멜 / 누텔라 / 잼">Chocolat maison / Caramel beurre salé maison / Nutella / Confiture</span><span class="dish-price">6.20€</span></li>
-            <li><span class="dish-name" data-en="Extra whipped cream" data-es="Suplemento de nata montada" data-it="Supplemento panna montata" data-nl="Extra slagroom" data-de="Extra Schlagsahne" data-kr="휘핑크림 추가">Supplément crème fouettée</span><span class="dish-price">1.50€</span></li>
-            <li><span class="dish-name" data-en="Extra scoop of ice cream" data-es="Suplemento bola de helado" data-it="Supplemento pallina di gelato" data-nl="Extra bol ijs" data-de="Extra Kugel Eis" data-kr="아이스크림 1스쿱 추가">Supplément boule de glace</span><span class="dish-price">2.00€</span></li>
-            </ul>
-            </div>
-            </div>
-            <!-- SECTION DES MENUS (BASSIN & MATELOTE SUR 2 COLONNES) -->
-            <div class="menu-two-columns" style="margin-top: 50px;">
-            <!-- MENU BASSIN -->
-            <div class="menu-column-card">
-            <svg class="menu-icon" viewBox="0 0 48 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2,8 C8,2 8,14 14,8 C20,2 20,14 26,8 C32,2 32,14 38,8 C41,5 43,5 46,8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-            <h3 class="menu-title-cursive" data-en="Bassin Menu" data-es="Menú Bassin" data-it="Menù Bassin" data-nl="Menu Bassin" data-de="Menü Bassin" data-kr="바생 메뉴">Menu Bassin</h3>
-            <p class="menu-formule-desc" data-en="Starter + main or main + dessert: &lt;strong&gt;25 €&lt;/strong&gt;&lt;br&gt;Starter + main + dessert: &lt;strong&gt;29 €&lt;/strong&gt;" data-es="Entrante + plato o plato + postre: &lt;strong&gt;25 €&lt;/strong&gt;&lt;br&gt;Entrante + plato + postre: &lt;strong&gt;29 €&lt;/strong&gt;" data-it="Antipasto + piatto o piatto + dessert: &lt;strong&gt;25 €&lt;/strong&gt;&lt;br&gt;Antipasto + piatto + dessert: &lt;strong&gt;29 €&lt;/strong&gt;" data-nl="Voorgerecht + hoofdgerecht of hoofdgerecht + dessert: &lt;strong&gt;25 €&lt;/strong&gt;&lt;br&gt;Voorgerecht + hoofdgerecht + dessert: &lt;strong&gt;29 €&lt;/strong&gt;" data-de="Vorspeise + Hauptgericht oder Hauptgericht + Dessert: &lt;strong&gt;25 €&lt;/strong&gt;&lt;br&gt;Vorspeise + Hauptgericht + Dessert: &lt;strong&gt;29 €&lt;/strong&gt;" data-kr="전채+메인 또는 메인+디저트: &lt;strong&gt;25 €&lt;/strong&gt;&lt;br&gt;전채+메인+디저트: &lt;strong&gt;29 €&lt;/strong&gt;">Entrée + plat ou plat + dessert : <strong>25 €</strong><br>Entrée + plat + dessert : <strong>29 €</strong></p>
-            <div class="menu-group-title" data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채">Entrées</div>
-            <ul class="menu-star-list">
-            <li data-en="Norman crispy pastry &lt;small&gt;(andouille sausage, apple, camembert)&lt;/small&gt;" data-es="Crujiente normando &lt;small&gt;(andouille, manzana, camembert)&lt;/small&gt;" data-it="Croccante normanno &lt;small&gt;(andouille, mela, camembert)&lt;/small&gt;" data-nl="Normandisch krokantje &lt;small&gt;(andouille, appel, camembert)&lt;/small&gt;" data-de="Normannisches Knuspergebäck &lt;small&gt;(Andouille, Apfel, Camembert)&lt;/small&gt;" data-kr="노르망디식 크루스티앙 &lt;small&gt;(앙두이유 소시지, 사과, 카망베르 치즈)&lt;/small&gt;">Croustillant normand <small>(andouille, pomme, camembert)</small></li>
-            <li data-en="Fisherman&#x27;s platter &lt;small&gt;(2 oysters, whelks, shrimp)&lt;/small&gt;, extra 2 €" data-es="Plato del pescador &lt;small&gt;(2 ostras, bocinas, gambas)&lt;/small&gt;, suplemento 2 €" data-it="Piatto del pescatore &lt;small&gt;(2 ostriche, lumache di mare, gamberi)&lt;/small&gt;, supplemento 2 €" data-nl="Vissersbord &lt;small&gt;(2 oesters, wulken, garnalen)&lt;/small&gt;, toeslag 2 €" data-de="Fischerteller &lt;small&gt;(2 Austern, Wellhornschnecken, Garnelen)&lt;/small&gt;, Aufpreis 2 €" data-kr="어부의 접시 &lt;small&gt;(굴 2개, 쇠고둥, 새우)&lt;/small&gt;, 추가 2 €">Assiette du pêcheur <small>(2 huîtres, bulots, crevettes)</small>, supplément 2 €</li>
-            <li data-en="Soup of the moment" data-es="Sopa del momento" data-it="Zuppa del momento" data-nl="Soep van het moment" data-de="Suppe des Tages" data-kr="오늘의 수프">Soupe du moment</li>
-            <li data-en="Gizzard salad" data-es="Ensalada de mollejas" data-it="Insalata di ventrigli" data-nl="Salade met kippenmaagjes" data-de="Salat mit Geflügelmägen" data-kr="닭 모래집 샐러드">Salade de gésiers</li>
-            </ul>
-            <div class="menu-separator-img">❖ ❖ ❖</div>
-            <div class="menu-group-title" data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</div>
-            <ul class="menu-star-list">
-            <li data-en="Mussels and fries &lt;small&gt;(marinière, cream, camembert, roquefort or chorizo)&lt;/small&gt;" data-es="Mejillones con patatas fritas &lt;small&gt;(marinera, nata, camembert, roquefort o chorizo)&lt;/small&gt;" data-it="Cozze e patatine &lt;small&gt;(alla marinara, panna, camembert, roquefort o chorizo)&lt;/small&gt;" data-nl="Mosselen met friet &lt;small&gt;(marinière, room, camembert, roquefort of chorizo)&lt;/small&gt;" data-de="Muscheln mit Pommes &lt;small&gt;(Marinière, Sahne, Camembert, Roquefort oder Chorizo)&lt;/small&gt;" data-kr="홍합과 감자튀김 &lt;small&gt;(마리니에르, 크림, 카망베르, 로크포르 또는 초리소)&lt;/small&gt;">Moules, frites <small>(marinière, crème, camembert, roquefort ou chorizo)</small></li>
-            <li data-en="Butcher&#x27;s cut, pepper sauce, fries" data-es="Pieza del carnicero, salsa de pimienta, patatas fritas" data-it="Taglio del macellaio, salsa al pepe, patatine" data-nl="Stuk van de slager, pepersaus, friet" data-de="Stück vom Metzger, Pfeffersauce, Pommes" data-kr="정육점 특선 부위, 후추 소스, 감자튀김">Pièce du boucher, sauce au poivre, frites</li>
-            <li data-en="Fish brandade, salad" data-es="Brandada de pescado, ensalada" data-it="Brandade di pesce, insalata" data-nl="Visbrandade, salade" data-de="Fisch-Brandade, Salat" data-kr="생선 브랑다드, 샐러드">Brandade de poisson, salade</li>
-            <li data-en="Norman-style glazed chicken fillet, linguine" data-es="Filete de pollo laqueado a la normanda, linguine" data-it="Filetto di pollo laccato alla normanna, linguine" data-nl="Gelakte kipfilet op Normandische wijze, linguine" data-de="Glasiertes Hähnchenfilet nach normannischer Art, Linguine" data-kr="노르망디식 윤기 나는 닭가슴살, 링귀니">Filet de poulet laqué à la normande, linguine</li>
-            </ul>
-            <div class="menu-separator-img">❖ ❖ ❖</div>
-            <div class="menu-group-title" data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</div>
-            <ul class="menu-star-list">
-            <li data-en="Plate of 3 Norman cheeses" data-es="Plato de 3 quesos normandos" data-it="Piatto di 3 formaggi normanni" data-nl="Bord met 3 Normandische kazen" data-de="Teller mit 3 normannischen Käsesorten" data-kr="노르망디 치즈 3종 접시">Assiette de 3 fromages normands</li>
-            <li data-en="Brioche French toast, salted butter caramel and vanilla ice cream" data-es="Brioche perdida, caramelo de mantequilla salada y helado de vainilla" data-it="Brioche perduta, caramello al burro salato e gelato alla vaniglia" data-nl="Briochewentelteefje, gezouten boterkaramel en vanille-ijs" data-de="Brioche-Arme-Ritter, Salzbutterkaramell und Vanilleeis" data-kr="브리오슈 프렌치토스트, 솔티드 버터 캐러멜과 바닐라 아이스크림">Brioche perdue, caramel beurre salé et glace vanille</li>
-            <li data-en="Chocolate mousse" data-es="Mousse de chocolate" data-it="Mousse al cioccolato" data-nl="Chocolademousse" data-de="Schokoladenmousse" data-kr="초콜릿 무스">Mousse au chocolat</li>
-            <li data-en="Crème brûlée" data-es="Crème brûlée" data-it="Crème brûlée" data-nl="Crème brûlée" data-de="Crème brûlée" data-kr="크렘 브륄레">Crème brûlée</li>
-            </ul>
-            </div>
-            <!-- MENU MATELOTE -->
-            <div class="menu-column-card">
-            <svg class="menu-icon" viewBox="0 0 48 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2,8 C8,2 8,14 14,8 C20,2 20,14 26,8 C32,2 32,14 38,8 C41,5 43,5 46,8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-            <h3 class="menu-title-cursive" data-en="Matelote Menu" data-es="Menú Matelote" data-it="Menù Matelote" data-nl="Menu Matelote" data-de="Menü Matelote" data-kr="마틀로트 메뉴">Menu Matelote</h3>
-            <p class="menu-formule-desc" data-en="Starter + main or main + dessert: &lt;strong&gt;35 €&lt;/strong&gt;&lt;br&gt;Starter + main + dessert: &lt;strong&gt;39 €&lt;/strong&gt;" data-es="Entrante + plato o plato + postre: &lt;strong&gt;35 €&lt;/strong&gt;&lt;br&gt;Entrante + plato + postre: &lt;strong&gt;39 €&lt;/strong&gt;" data-it="Antipasto + piatto o piatto + dessert: &lt;strong&gt;35 €&lt;/strong&gt;&lt;br&gt;Antipasto + piatto + dessert: &lt;strong&gt;39 €&lt;/strong&gt;" data-nl="Voorgerecht + hoofdgerecht of hoofdgerecht + dessert: &lt;strong&gt;35 €&lt;/strong&gt;&lt;br&gt;Voorgerecht + hoofdgerecht + dessert: &lt;strong&gt;39 €&lt;/strong&gt;" data-de="Vorspeise + Hauptgericht oder Hauptgericht + Dessert: &lt;strong&gt;35 €&lt;/strong&gt;&lt;br&gt;Vorspeise + Hauptgericht + Dessert: &lt;strong&gt;39 €&lt;/strong&gt;" data-kr="전채+메인 또는 메인+디저트: &lt;strong&gt;35 €&lt;/strong&gt;&lt;br&gt;전채+메인+디저트: &lt;strong&gt;39 €&lt;/strong&gt;">Entrée + plat ou plat + dessert : <strong>35 €</strong><br>Entrée + plat + dessert : <strong>39 €</strong></p>
-            <div class="menu-group-title" data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채">Entrées</div>
-            <ul class="menu-star-list">
-            <li data-en="Chef&#x27;s foie gras" data-es="Foie gras del chef" data-it="Foie gras dello chef" data-nl="Foie gras van de chef" data-de="Foie gras des Küchenchefs" data-kr="셰프의 푸아그라">Foie gras du chef</li>
-            <li data-en="Breaded camembert with blueberry jam" data-es="Camembert empanado con mermelada de arándanos" data-it="Camembert impanato con confettura di mirtilli" data-nl="Gepaneerde camembert met bosbessenjam" data-de="Panierter Camembert mit Heidelbeermarmelade" data-kr="빵가루 입힌 카망베르와 블루베리 잼">Camembert pané et sa confiture de myrtilles</li>
-            <li data-en="6 oysters gratin with champagne cream" data-es="6 ostras gratinadas con crema de champán" data-it="6 ostriche gratinate con crema di champagne" data-nl="6 gegratineerde oesters met champagneroom" data-de="6 überbackene Austern mit Champagnersahne" data-kr="샴페인 크림 그라탱 굴 6개">6 huîtres gratinées à la crème de champagne</li>
-            </ul>
-            <div class="menu-separator-img">❖ ❖ ❖</div>
-            <div class="menu-group-title" data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</div>
-            <ul class="menu-star-list">
-            <li data-en="Sea bass fillet with fennel, crushed potatoes" data-es="Filete de lubina con hinojo, patatas machacadas" data-it="Filetto di branzino al finocchio, schiacciata di patate" data-nl="Zeebaarsfilet met venkel, geplette aardappelen" data-de="Wolfsbarschfilet mit Fenchel, Kartoffelstampf" data-kr="펜넬을 곁들인 농어 필레, 으깬 감자">Filet de bar au fenouil, écrasé de pommes de terre</li>
-            <li data-en="Ribeye steak, pepper sauce, fries and salad" data-es="Entrecot, salsa de pimienta, patatas fritas y ensalada" data-it="Entrecôte, salsa al pepe, patatine e insalata" data-nl="Entrecote, pepersaus, friet en salade" data-de="Entrecôte, Pfeffersauce, Pommes und Salat" data-kr="앙트레코트, 후추 소스, 감자튀김과 샐러드">Entrecôte, sauce au poivre, frites et salade</li>
-            <li data-en="Lamb shank, honey and rosemary, crushed potatoes" data-es="Codillo de cordero con miel y romero, patatas machacadas" data-it="Stinco d&#x27;agnello con miele e rosmarino, schiacciata di patate" data-nl="Lamsschenkel met honing en rozemarijn, geplette aardappelen" data-de="Lammhaxe mit Honig und Rosmarin, Kartoffelstampf" data-kr="꿀과 로즈마리 양 정강이살, 으깬 감자">Souris d'agneau, miel et romarin, écrasé de pommes de terre</li>
-            </ul>
-            <div class="menu-separator-img">❖ ❖ ❖</div>
-            <div class="menu-group-title" data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</div>
-            <ul class="menu-star-list">
-            <li data-en="Chef&#x27;s profiterole" data-es="Profiterol del chef" data-it="Profiterole dello chef" data-nl="Profiterole van de chef" data-de="Profiterole des Küchenchefs" data-kr="셰프의 프로피테롤">Profiterole du chef</li>
-            <li data-en="Coffee with mini desserts" data-es="Café con mini postres" data-it="Caffè con mini dessert" data-nl="Koffie met mini-desserts" data-de="Kaffee mit Mini-Desserts" data-kr="커피와 미니 디저트">Café gourmand</li>
-            <li data-en="Norman sundae" data-es="Copa normanda" data-it="Coppa normanna" data-nl="Normandische coupe" data-de="Normannischer Eisbecher" data-kr="노르망디 쿠프">Coupe normande</li>
-            </ul>
-            </div>
-            </div>
-            <!-- MENU ENFANT -->
-            <div class="menu-child-card" style="margin-top: 40px;">
-            <svg class="menu-icon" viewBox="0 0 48 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2,8 C8,2 8,14 14,8 C20,2 20,14 26,8 C32,2 32,14 38,8 C41,5 43,5 46,8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-            <h3 class="menu-title-cursive" data-en="Kids Menu" data-es="Menú Infantil" data-it="Menù Bambini" data-nl="Kindermenu" data-de="Kindermenü" data-kr="어린이 메뉴">Menu Enfant</h3>
-            <p class="menu-formule-desc" data-en="&lt;strong&gt;13 €&lt;/strong&gt; (under 10)" data-es="&lt;strong&gt;13 €&lt;/strong&gt; (menores de 10 años)" data-it="&lt;strong&gt;13 €&lt;/strong&gt; (sotto i 10 anni)" data-nl="&lt;strong&gt;13 €&lt;/strong&gt; (jonger dan 10 jaar)" data-de="&lt;strong&gt;13 €&lt;/strong&gt; (unter 10 Jahren)" data-kr="&lt;strong&gt;13 €&lt;/strong&gt; (10세 미만)"><strong>13 €</strong> (moins de 10 ans)</p>
-            <div class="menu-group-title" data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</div>
-            <ul class="menu-star-list" style="display: inline-block; text-align: left;">
-            <li data-en="Plate of mussels marinière, fries" data-es="Plato de mejillones a la marinera, patatas fritas" data-it="Piatto di cozze alla marinara, patatine" data-nl="Bord mosselen marinière, friet" data-de="Teller Muscheln Marinière, Pommes" data-kr="마리니에르 홍합 접시, 감자튀김">Assiette de moules marinières, frites</li>
-            <li data-en="Chicken fillet in cream sauce" data-es="Filete de pollo a la crema" data-it="Filetto di pollo alla panna" data-nl="Kipfilet in roomsaus" data-de="Hähnchenfilet in Sahnesauce" data-kr="크림 소스 닭가슴살">Filet de poulet à la crème</li>
-            <li data-en="Fish of the day in cream sauce" data-es="Pescado del día a la crema" data-it="Pesce del giorno alla panna" data-nl="Vis van de dag in roomsaus" data-de="Fisch des Tages in Sahnesauce" data-kr="크림 소스 오늘의 생선">Poisson du jour à la crème</li>
-            <li data-en="Breaded chicken strips" data-es="Tiras de pollo empanado" data-it="Straccetti di pollo impanato" data-nl="Gepaneerde kipreepjes" data-de="Panierte Hähnchenstreifen" data-kr="빵가루 입힌 닭고기 스트립">Aiguillettes de poulet pané</li>
-            </ul>
-            <div class="menu-separator-img">❖ ❖ ❖</div>
-            <div class="menu-group-title" data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</div>
-            <ul class="menu-star-list" style="display: inline-block; text-align: left;">
-            <li data-en="Sugar crêpe" data-es="Crêpe con azúcar" data-it="Crêpe con zucchero" data-nl="Crêpe met suiker" data-de="Crêpe mit Zucker" data-kr="설탕 크레프">Crêpe au sucre</li>
-            <li data-en="1 scoop of ice cream of your choice" data-es="1 bola de helado a elegir" data-it="1 pallina di gelato a scelta" data-nl="1 bol ijs naar keuze" data-de="1 Kugel Eis nach Wahl" data-kr="아이스크림 1스쿱 (맛 선택)">1 boule de glace au choix</li>
-            </ul>
-            </div>
-            <p class="carte-note" data-en="All prices are in euros, service included." data-es="Todos nuestros precios están en euros, servicio incluido." data-it="Tutti i prezzi sono in euro, servizio incluso." data-nl="Al onze prijzen zijn in euro, bediening inbegrepen." data-de="Alle Preise in Euro, Bedienung inbegriffen." data-kr="모든 가격은 유로이며 봉사료가 포함되어 있습니다.">Tous nos tarifs sont en euros, service compris.</p>
+<!-- DÉBUT SAINT-SYLVESTRE (carte) : disparaît tout seul le 1er janvier 2027 à 6 h -->
+<section class="fete" data-sylvestre>
+<article class="sylvestre" id="saint-sylvestre" aria-labelledby="syl-titre">
+    <div class="syl-nuit"><img src="sylvestre/quai-1800.webp" srcset="sylvestre/quai-1100.webp 1100w, sylvestre/quai-1800.webp 1800w" sizes="(max-width: 760px) 652px, 928px" width="1800" height="640" alt="Illustration : le quai Sainte-Catherine à Honfleur sous la neige, la nuit ; à gauche, La Matelote éclairée, avec son balcon et sa vitrine jaune" data-alt="quai" loading="lazy"></div>
+    <picture><source media="(max-width: 480px)" srcset="sylvestre/guirlande-tel.webp" width="970" height="422"><img class="syl-guirlande" src="sylvestre/guirlande-1900.webp" srcset="sylvestre/guirlande-1200.webp 1200w, sylvestre/guirlande-1900.webp 1900w" sizes="(max-width: 760px) 853px, 1118px" width="1900" height="471" alt="" loading="lazy"></picture>
+    <p class="syl-boule"><span class="syl-cache" data-en="Menu price: " data-es="Precio del menú: " data-it="Prezzo del menù: " data-nl="Prijs van het menu: " data-de="Menüpreis: " data-kr="메뉴 가격: ">Prix du menu&nbsp;: </span>69<small>&nbsp;€</small></p>
+    <div class="syl-papier">
+    <h3 class="syl-titre" id="syl-titre" data-en="New Year’s Eve Menu" data-es="Menú de Nochevieja" data-it="Menù di San Silvestro" data-nl="Oudejaarsmenu" data-de="Silvestermenü" data-kr="새해 전야 메뉴">Menu de la <span class="syl-nc">Saint-Sylvestre</span></h3>
+    <p class="syl-date" data-en="Thursday 31 December" data-es="Jueves 31 de diciembre" data-it="Giovedì 31 dicembre" data-nl="Donderdag 31 december" data-de="Donnerstag, 31. Dezember" data-kr="12월 31일 목요일">Jeudi 31&nbsp;décembre</p>
+    <div class="syl-liens"><a class="syl-carte syl-vite" href="#syl-reserver" data-en="Book" data-es="Reservar" data-it="Prenotare" data-nl="Reserveren" data-de="Reservieren" data-kr="예약하기">Réserver</a><a class="syl-carte" href="#carte" data-en="See our usual menu" data-es="Ver la carta habitual" data-it="Vedi il menù abituale" data-nl="Bekijk onze gewone kaart" data-de="Zur gewohnten Speisekarte" data-kr="평소 메뉴 보기">Voir la carte habituelle</a></div>
+    <p><span class="syl-plat" data-en="Chef’s amuse-bouches" data-es="Aperitivos del chef" data-it="Stuzzichini dello chef" data-nl="Amuses van de chef" data-de="Amuse-Gueules des Küchenchefs" data-kr="셰프의 아뮤즈 부쉬(한입 요리)">Amuse-bouches du chef</span></p>
+    <img class="syl-sep" src="sylvestre/sep-noeud.webp" width="560" height="140" alt="" loading="lazy">
+    <ul class="syl-choix" role="list">
+    <li><span class="syl-plat" data-en="Chef’s foie gras with calvados" data-es="Foie gras del chef al calvados" data-it="Foie gras dello chef al calvados" data-nl="Foie gras van de chef met calvados" data-de="Foie gras des Küchenchefs mit Calvados" data-kr="칼바도스를 넣은 셰프의 푸아그라">Foie gras du chef au calvados</span><small class="syl-detail" data-en="onion chutney, homemade spiced bread" data-es="chutney de cebolla, pan de especias casero" data-it="chutney di cipolle, pan di spezie fatto in casa" data-nl="uienchutney, huisgemaakte peperkoek" data-de="Zwiebelchutney, hausgemachtes Gewürzbrot" data-kr="양파 처트니, 홈메이드 팽 데피스(향신료 빵)">chutney d’oignons, pain d’épices maison</small></li>
+    <li><span class="syl-ou" data-en="or" data-es="o" data-it="o" data-nl="of" data-de="oder" data-kr="또는">ou</span><span class="syl-plat" data-en="6 oysters, gratinated with champagne &lt;em&gt;or&lt;/em&gt; served cold" data-es="6 ostras gratinadas al champán &lt;em&gt;o&lt;/em&gt; frías" data-it="6 ostriche gratinate allo champagne &lt;em&gt;o&lt;/em&gt; fredde" data-nl="6 oesters, gegratineerd met champagne &lt;em&gt;of&lt;/em&gt; koud geserveerd" data-de="6 Austern, mit Champagner gratiniert &lt;em&gt;oder&lt;/em&gt; kalt serviert" data-kr="굴 6개 (샴페인 그라탱 또는 차가운 굴 중 선택)">6&nbsp;huîtres gratinées au champagne <em>ou</em> froides</span><small class="syl-detail" data-en="from Père Gus" data-es="de Père Gus" data-it="di Père Gus" data-nl="van Père Gus" data-de="von Père Gus" data-kr="페르 귀스(Père Gus)의 굴">du Père Gus</small></li>
+    <li><span class="syl-ou" data-en="or" data-es="o" data-it="o" data-nl="of" data-de="oder" data-kr="또는">ou</span><span class="syl-plat" data-en="Pan-seared scallops" data-es="Vieiras salteadas" data-it="Capesante scottate in padella" data-nl="Gebakken sint-jakobsschelpen" data-de="Gebratene Jakobsmuscheln" data-kr="팬에 구운 가리비 관자">Noix de <span class="syl-nc">Saint-Jacques</span> poêlées</span><small class="syl-detail" data-en="creamed leeks" data-es="puerros pochados" data-it="porri stufati" data-nl="zacht gestoofde prei" data-de="geschmorter Lauch" data-kr="부드럽게 익힌 서양 대파(리크)">fondue de poireaux</small></li>
+    </ul>
+    <img class="syl-sep" src="sylvestre/sep-pomme.webp" width="560" height="140" alt="" loading="lazy">
+    <p><span class="syl-plat" data-en="Trou normand" data-es="Trou normand" data-it="Trou normand" data-nl="Trou normand" data-de="Trou normand" data-kr="트루 노르망">Trou normand</span><small class="syl-detail" data-en="Norman palate cleanser: 1 scoop of apple ice cream, calvados" data-es="pausa normanda entre platos: 1 bola de helado de manzana, calvados" data-it="pausa normanna tra una portata e l’altra: 1 pallina di gelato alla mela, calvados" data-nl="Normandische verfrissing tussen de gangen: 1 bol appelijs, calvados" data-de="normannische Erfrischung zwischen den Gängen: 1 Kugel Apfeleis, Calvados" data-kr="코스 사이 입가심: 사과 아이스크림 1스쿱, 칼바도스(사과 브랜디)">1&nbsp;boule de glace pomme, calvados</small></p>
+    <img class="syl-sep" src="sylvestre/sep-romarin.webp" width="560" height="140" alt="" loading="lazy">
+    <ul class="syl-choix" role="list">
+    <li><span class="syl-plat" data-en="Lamb shank with honey and rosemary" data-es="Jarrete de cordero con miel y romero" data-it="Stinco d’agnello con miele e rosmarino" data-nl="Lamsschenkel met honing en rozemarijn" data-de="Lammhaxe mit Honig und Rosmarin" data-kr="꿀과 로즈마리를 곁들인 양 정강이살">Souris d’agneau miel et romarin</span></li>
+    <li><span class="syl-ou" data-en="or" data-es="o" data-it="o" data-nl="of" data-de="oder" data-kr="또는">ou</span><span class="syl-plat" data-en="Monkfish medallion with saffron" data-es="Medallón de rape al azafrán" data-it="Medaglione di rana pescatrice allo zafferano" data-nl="Zeeduivelmedaillon met saffraan" data-de="Seeteufelmedaillon mit Safran" data-kr="사프란 향 아귀 메달리온">Médaillon de lotte au safran</span></li>
+    <li><span class="syl-ou" data-en="or" data-es="o" data-it="o" data-nl="of" data-de="oder" data-kr="또는">ou</span><span class="syl-plat" data-en="Beef fillet Rossini" data-es="Solomillo de ternera Rossini" data-it="Filetto di manzo alla Rossini" data-nl="Ossenhaas Rossini" data-de="Rinderfilet Rossini" data-kr="로시니 스타일 소고기 안심">Filet de bœuf Rossini</span><small class="syl-detail" data-en="served with butternut squash purée, potato gratin and seasonal vegetables" data-es="acompañado de puré de calabaza butternut, gratén de patata y verduras de temporada" data-it="accompagnato da purea di zucca butternut, gratin di patate e verdure di stagione" data-nl="met puree van butternutpompoen, aardappelgratin en seizoensgroenten" data-de="mit Butternusskürbis-Püree, Kartoffelgratin und Gemüse der Saison" data-kr="버터넛 호박 퓌레, 감자 그라탱, 제철 채소 곁들임">accompagné de purée de butternut, gratin de pommes de terre et légumes de saison</small></li>
+    </ul>
+    <img class="syl-sep" src="sylvestre/sep-houx.webp" width="560" height="140" alt="" loading="lazy">
+    <p><span class="syl-plat" data-en="Cheese duo" data-es="Dúo de quesos" data-it="Duo di formaggi" data-nl="Kaasduo" data-de="Käse-Duo" data-kr="치즈 2종">Duo de fromages</span><small class="syl-detail" data-en="camembert and pont-l’évêque" data-es="camembert y pont-l’évêque" data-it="camembert e pont-l’évêque" data-nl="camembert en pont-l’évêque" data-de="Camembert und Pont-l’Évêque" data-kr="카망베르, 퐁레베크">camembert et pont-l’évêque</small></p>
+    <img class="syl-sep" src="sylvestre/sep-etoile.webp" width="560" height="140" alt="" loading="lazy">
+    <p><span class="syl-plat" data-en="Chef’s dessert selection" data-es="Surtido de postres del chef" data-it="Selezione di dolci dello chef" data-nl="Dessertassortiment van de chef" data-de="Dessertvariation des Küchenchefs" data-kr="셰프의 디저트 모둠">Farandole de desserts du chef</span></p>
+    <div class="syl-reserver" id="syl-reserver">
+    <a class="syl-appel" href="tel:+33981287611" data-en="Book on +33 9 81 28 76 11" data-es="Reservas: +33 9 81 28 76 11" data-it="Prenotazioni: +33 9 81 28 76 11" data-nl="Reserveren: +33 9 81 28 76 11" data-de="Reservierung: +33 9 81 28 76 11" data-kr="예약 +33 9 81 28 76 11">Réserver au 09&nbsp;81&nbsp;28&nbsp;76&nbsp;11</a><br>
+    <a class="syl-wa" href="https://wa.me/33679109266?text=R%C3%A9servation%20r%C3%A9veillon%20du%2031%20d%C3%A9cembre%20%2F%20New%20Year%27s%20Eve%20booking%20%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-en="Book on WhatsApp" data-es="Reservar por WhatsApp" data-it="Prenotare via WhatsApp" data-nl="Reserveren via WhatsApp" data-de="Per WhatsApp reservieren" data-kr="WhatsApp으로 예약">Réserver par WhatsApp</span></a>
+    </div>
+    <img class="syl-bouquet-g" src="sylvestre/bouquet-gauche.webp" width="500" height="500" alt="" loading="lazy">
+    <img class="syl-bouquet-d" src="sylvestre/bouquet-droit.webp" width="700" height="700" alt="" loading="lazy">
+    </div>
+</article>
+</section>
+<script>
+(function () {
+    var blocs = document.querySelectorAll('[data-sylvestre]'), feuille = document.getElementById('saint-sylvestre');
+    if (Date.now() >= Date.UTC(2027, 0, 1, 5)) { blocs.forEach(function (el) { el.remove(); }); return; }
+    if (!('IntersectionObserver' in window)) { feuille.classList.add('syl-proche'); return; }
+    new IntersectionObserver(function (vus, veille) { if (vus[0].isIntersecting) { feuille.classList.add('syl-proche'); veille.disconnect(); } }, { rootMargin: '900px' }).observe(feuille);
+    new IntersectionObserver(function (vus, veille) { if (vus[0].isIntersecting) { feuille.classList.add('syl-vu'); veille.disconnect(); } }).observe(feuille);
+})();
+</script>
+<!-- FIN SAINT-SYLVESTRE (carte) -->
 
-        </div>
-    </section>
+<section class="menus" id="menus">
+  <h2 data-en="Our set menus" data-es="Nuestros menús" data-it="I nostri menù" data-nl="Onze menu’s" data-de="Unsere Menüs" data-kr="세트 메뉴">Nos menus</h2>
+  <div class="livre">
+    <article class="page gauche"><h3 data-en="Bassin Menu" data-es="Menú Bassin" data-it="Menù Bassin" data-nl="Menu Bassin" data-de="Menü Bassin" data-kr="바생 메뉴">Menu Bassin</h3><div class="tarifs"><p><span data-en="Starter + main or main + dessert" data-es="Entrante + plato o plato + postre" data-it="Antipasto + piatto o piatto + dessert" data-nl="Voorgerecht + hoofdgerecht of hoofdgerecht + dessert" data-de="Vorspeise + Hauptgericht oder Hauptgericht + Dessert" data-kr="전채+메인 또는 메인+디저트">Entrée + plat ou plat + dessert</span><span class="prix" data-p="25">25&nbsp;€</span></p><p><span data-en="Starter + main + dessert" data-es="Entrante + plato + postre" data-it="Antipasto + piatto + dessert" data-nl="Voorgerecht + hoofdgerecht + dessert" data-de="Vorspeise + Hauptgericht + Dessert" data-kr="전채+메인+디저트">Entrée + plat + dessert</span><span class="prix" data-p="29">29&nbsp;€</span></p></div><button class="deplier" type="button" aria-controls="choix-gauche" hidden></button><div class="choix" id="choix-gauche"><h4 data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채">Entrées</h4><ul><li data-en="Norman crispy pastry &lt;small&gt;(andouille sausage, apple, camembert)&lt;/small&gt;" data-es="Crujiente normando &lt;small&gt;(andouille, manzana, camembert)&lt;/small&gt;" data-it="Croccante normanno &lt;small&gt;(andouille, mela, camembert)&lt;/small&gt;" data-nl="Normandisch krokantje &lt;small&gt;(andouille, appel, camembert)&lt;/small&gt;" data-de="Normannisches Knuspergebäck &lt;small&gt;(Andouille, Apfel, Camembert)&lt;/small&gt;" data-kr="노르망디식 크루스티앙 &lt;small&gt;(앙두이유 소시지, 사과, 카망베르 치즈)&lt;/small&gt;">Croustillant normand <small>(andouille, pomme, camembert)</small></li><li data-en="Fisherman’s platter &lt;small&gt;(2 oysters, whelks, shrimp)&lt;/small&gt;, extra €2" data-es="Plato del pescador &lt;small&gt;(2 ostras, bocinas, gambas)&lt;/small&gt;, suplemento 2 €" data-it="Piatto del pescatore &lt;small&gt;(2 ostriche, lumache di mare, gamberi)&lt;/small&gt;, supplemento 2 €" data-nl="Vissersbord &lt;small&gt;(2 oesters, wulken, garnalen)&lt;/small&gt;, toeslag € 2" data-de="Fischerteller &lt;small&gt;(2 Austern, Wellhornschnecken, Garnelen)&lt;/small&gt;, Aufpreis 2 €" data-kr="어부의 접시 &lt;small&gt;(굴 2개, 쇠고둥, 새우)&lt;/small&gt;, 추가 €2">Assiette du pêcheur <small>(2 huîtres, bulots, crevettes)</small>, supplément 2 €</li><li data-en="Soup of the day" data-es="Sopa del momento" data-it="Zuppa del momento" data-nl="Soep van het moment" data-de="Suppe des Tages" data-kr="오늘의 수프">Soupe du moment</li><li data-en="Gizzard salad" data-es="Ensalada de mollejas" data-it="Insalata di ventrigli" data-nl="Salade met kippenmaagjes" data-de="Salat mit Geflügelmägen" data-kr="닭 모래집 샐러드">Salade de gésiers</li></ul><h4 data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</h4><ul><li data-en="Mussels and fries &lt;small&gt;(marinière, cream, camembert, roquefort or chorizo)&lt;/small&gt;" data-es="Mejillones con patatas fritas &lt;small&gt;(marinera, nata, camembert, roquefort o chorizo)&lt;/small&gt;" data-it="Cozze e patatine &lt;small&gt;(alla marinara, panna, camembert, roquefort o chorizo)&lt;/small&gt;" data-nl="Mosselen met friet &lt;small&gt;(marinière, room, camembert, roquefort of chorizo)&lt;/small&gt;" data-de="Muscheln mit Pommes &lt;small&gt;(Marinière, Sahne, Camembert, Roquefort oder Chorizo)&lt;/small&gt;" data-kr="홍합과 감자튀김 &lt;small&gt;(마리니에르, 크림, 카망베르, 로크포르 또는 초리소)&lt;/small&gt;">Moules, frites <small>(marinière, crème, camembert, roquefort ou chorizo)</small></li><li data-en="Butcher’s cut, pepper sauce, fries" data-es="Pieza del carnicero, salsa de pimienta, patatas fritas" data-it="Taglio del macellaio, salsa al pepe, patatine" data-nl="Stuk van de slager, pepersaus, friet" data-de="Stück vom Metzger, Pfeffersauce, Pommes" data-kr="정육점 특선 부위, 후추 소스, 감자튀김">Pièce du boucher, sauce au poivre, frites</li><li data-en="Fish brandade, salad" data-es="Brandada de pescado, ensalada" data-it="Brandade di pesce, insalata" data-nl="Visbrandade, salade" data-de="Fisch-Brandade, Salat" data-kr="생선 브랑다드, 샐러드">Brandade de poisson, salade</li><li data-en="Norman-style glazed chicken fillet, linguine" data-es="Filete de pollo laqueado a la normanda, linguine" data-it="Filetto di pollo laccato alla normanna, linguine" data-nl="Gelakte kipfilet op Normandische wijze, linguine" data-de="Glasiertes Hähnchenfilet nach normannischer Art, Linguine" data-kr="노르망디식 윤기 나는 닭가슴살, 링귀니">Filet de poulet laqué à la normande, linguine</li></ul><h4 data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</h4><ul><li data-en="Plate of 3 Norman cheeses" data-es="Plato de 3 quesos normandos" data-it="Piatto di 3 formaggi normanni" data-nl="Bord met 3 Normandische kazen" data-de="Teller mit 3 normannischen Käsesorten" data-kr="노르망디 치즈 3종 접시">Assiette de 3 fromages normands</li><li data-en="Brioche French toast, salted butter caramel and vanilla ice cream" data-es="Brioche perdida, caramelo de mantequilla salada y helado de vainilla" data-it="Brioche perduta, caramello al burro salato e gelato alla vaniglia" data-nl="Briochewentelteefje, gezouten boterkaramel en vanille-ijs" data-de="Brioche-Arme-Ritter, Salzbutterkaramell und Vanilleeis" data-kr="브리오슈 프렌치토스트, 솔티드 버터 캐러멜과 바닐라 아이스크림">Brioche perdue, caramel beurre salé et glace vanille</li><li data-en="Chocolate mousse" data-es="Mousse de chocolate" data-it="Mousse al cioccolato" data-nl="Chocolademousse" data-de="Schokoladenmousse" data-kr="초콜릿 무스">Mousse au chocolat</li><li data-en="Crème brûlée" data-es="Crème brûlée" data-it="Crème brûlée" data-nl="Crème brûlée" data-de="Crème brûlée" data-kr="크렘 브륄레">Crème brûlée</li></ul></div></article>
+    <article class="page droite"><h3 data-en="Matelote Menu" data-es="Menú Matelote" data-it="Menù Matelote" data-nl="Menu Matelote" data-de="Menü Matelote" data-kr="마틀로트 메뉴">Menu Matelote</h3><div class="tarifs"><p><span data-en="Starter + main or main + dessert" data-es="Entrante + plato o plato + postre" data-it="Antipasto + piatto o piatto + dessert" data-nl="Voorgerecht + hoofdgerecht of hoofdgerecht + dessert" data-de="Vorspeise + Hauptgericht oder Hauptgericht + Dessert" data-kr="전채+메인 또는 메인+디저트">Entrée + plat ou plat + dessert</span><span class="prix" data-p="35">35&nbsp;€</span></p><p><span data-en="Starter + main + dessert" data-es="Entrante + plato + postre" data-it="Antipasto + piatto + dessert" data-nl="Voorgerecht + hoofdgerecht + dessert" data-de="Vorspeise + Hauptgericht + Dessert" data-kr="전채+메인+디저트">Entrée + plat + dessert</span><span class="prix" data-p="39">39&nbsp;€</span></p></div><button class="deplier" type="button" aria-controls="choix-droite" hidden></button><div class="choix" id="choix-droite"><h4 data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채">Entrées</h4><ul><li data-en="Chef’s foie gras" data-es="Foie gras del chef" data-it="Foie gras dello chef" data-nl="Foie gras van de chef" data-de="Foie gras des Küchenchefs" data-kr="셰프의 푸아그라">Foie gras du chef</li><li data-en="Breaded camembert with blueberry jam" data-es="Camembert empanado con mermelada de arándanos" data-it="Camembert impanato con confettura di mirtilli" data-nl="Gepaneerde camembert met bosbessenjam" data-de="Panierter Camembert mit Heidelbeermarmelade" data-kr="빵가루 입힌 카망베르와 블루베리 잼">Camembert pané et sa confiture de myrtilles</li><li data-en="6 oysters gratin with champagne cream" data-es="6 ostras gratinadas con crema de champán" data-it="6 ostriche gratinate con crema di champagne" data-nl="6 gegratineerde oesters met champagneroom" data-de="6 überbackene Austern mit Champagnersahne" data-kr="샴페인 크림 그라탱 굴 6개">6 huîtres gratinées à la crème de champagne</li></ul><h4 data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</h4><ul><li data-en="Sea bass fillet with fennel, crushed potatoes" data-es="Filete de lubina con hinojo, patatas machacadas" data-it="Filetto di branzino al finocchio, schiacciata di patate" data-nl="Zeebaarsfilet met venkel, geplette aardappelen" data-de="Wolfsbarschfilet mit Fenchel, Kartoffelstampf" data-kr="펜넬을 곁들인 농어 필레, 으깬 감자">Filet de bar au fenouil, écrasé de pommes de terre</li><li data-en="Ribeye steak, pepper sauce, fries and salad" data-es="Entrecot, salsa de pimienta, patatas fritas y ensalada" data-it="Entrecôte, salsa al pepe, patatine e insalata" data-nl="Entrecote, pepersaus, friet en salade" data-de="Entrecôte, Pfeffersauce, Pommes und Salat" data-kr="앙트레코트, 후추 소스, 감자튀김과 샐러드">Entrecôte, sauce au poivre, frites et salade</li><li data-en="Lamb shank, honey and rosemary, crushed potatoes" data-es="Codillo de cordero con miel y romero, patatas machacadas" data-it="Stinco d’agnello con miele e rosmarino, schiacciata di patate" data-nl="Lamsschenkel met honing en rozemarijn, geplette aardappelen" data-de="Lammhaxe mit Honig und Rosmarin, Kartoffelstampf" data-kr="꿀과 로즈마리 양 정강이살, 으깬 감자">Souris d’agneau, miel et romarin, écrasé de pommes de terre</li></ul><h4 data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</h4><ul><li data-en="Chef’s profiterole" data-es="Profiterol del chef" data-it="Profiterole dello chef" data-nl="Profiterole van de chef" data-de="Profiterole des Küchenchefs" data-kr="셰프의 프로피테롤">Profiterole du chef</li><li data-en="Coffee with mini desserts" data-es="Café con mini postres" data-it="Caffè con mini dessert" data-nl="Koffie met mini-desserts" data-de="Kaffee mit Mini-Desserts" data-kr="커피와 미니 디저트">Café gourmand</li><li data-en="Norman sundae" data-es="Copa normanda" data-it="Coppa normanna" data-nl="Normandische coupe" data-de="Normannischer Eisbecher" data-kr="노르망디 쿠프">Coupe normande</li></ul></div><img class="rose" src="fond-logo.png" alt="" width="195" height="197" loading="lazy"></article>
+    <article class="enfant"><header><h3 data-en="Kids Menu" data-es="Menú Infantil" data-it="Menù Bambini" data-nl="Kindermenu" data-de="Kindermenü" data-kr="어린이 메뉴">Menu Enfant</h3><p><span class="prix" data-p="13">13&nbsp;€</span><span data-en="under 10" data-es="menores de 10 años" data-it="sotto i 10 anni" data-nl="jonger dan 10 jaar" data-de="unter 10 Jahren" data-kr="10세 미만">moins de 10 ans</span></p><button class="deplier" type="button" aria-controls="choix-enfant" hidden></button></header><div class="choix" id="choix-enfant"><div><h4 data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</h4><ul><li data-en="Plate of mussels marinière, fries" data-es="Plato de mejillones a la marinera, patatas fritas" data-it="Piatto di cozze alla marinara, patatine" data-nl="Bord mosselen marinière, friet" data-de="Teller Muscheln Marinière, Pommes" data-kr="마리니에르 홍합 접시, 감자튀김">Assiette de moules marinières, frites</li><li data-en="Chicken fillet in cream sauce" data-es="Filete de pollo a la crema" data-it="Filetto di pollo alla panna" data-nl="Kipfilet in roomsaus" data-de="Hähnchenfilet in Sahnesauce" data-kr="크림 소스 닭가슴살">Filet de poulet à la crème</li><li data-en="Fish of the day in cream sauce" data-es="Pescado del día a la crema" data-it="Pesce del giorno alla panna" data-nl="Vis van de dag in roomsaus" data-de="Fisch des Tages in Sahnesauce" data-kr="크림 소스 오늘의 생선">Poisson du jour à la crème</li><li data-en="Breaded chicken strips" data-es="Tiras de pollo empanado" data-it="Straccetti di pollo impanato" data-nl="Gepaneerde kipreepjes" data-de="Panierte Hähnchenstreifen" data-kr="빵가루 입힌 닭고기 스트립">Aiguillettes de poulet pané</li></ul></div><div><h4 data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</h4><ul><li data-en="Sugar crêpe" data-es="Crêpe con azúcar" data-it="Crêpe con zucchero" data-nl="Crêpe met suiker" data-de="Crêpe mit Zucker" data-kr="설탕 크레프">Crêpe au sucre</li><li data-en="1 scoop of ice cream of your choice" data-es="1 bola de helado a elegir" data-it="1 pallina di gelato a scelta" data-nl="1 bol ijs naar keuze" data-de="1 Kugel Eis nach Wahl" data-kr="아이스크림 1스쿱 (맛 선택)">1 boule de glace au choix</li></ul></div></div></article>
+  </div>
+</section>
 
-    <!-- SECTION ILLUSTRATION PLATS & DESSERTS -->
-    <section class="gallery-preview container">
-        <h2>Le Fait Maison en Images</h2>
-        <div class="gallery-grid">
-            <div class="gallery-card">
-                <img src="image_matelote_poisson.jpg" alt="Matelote de poisson, Saint-Jacques et saumon">
-                <p>Nos poissons et arrivages frais</p>
-            </div>
-            <div class="gallery-card">
-                <div class="gallery-card-split">
-                    <img src="image_profiteroles_maison.jpg" alt="Choux à la crème faits maison, tout juste sortis du four">
-                    <img src="image_coupe_glacee_maison.jpg" alt="Coupe glacée maison, profiterole, glace et chantilly">
-                </div>
-                <p>Nos douceurs et coupes glacées maison</p>
-            </div>
-        </div>
-    </section>
+<section class="carte" id="carte">
+  <h2 data-en="Our menu" data-es="Nuestra carta" data-it="La nostra carta" data-nl="Onze kaart" data-de="Unsere Speisekarte" data-kr="메뉴">Notre carte</h2>
+  <nav class="onglets" data-aria="categories"><ul><li><a href="#c-entrees"><span data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채 요리">Entrées</span></a></li><li><a href="#c-fruitsdemer"><span data-en="Seafood" data-es="Mariscos" data-it="Frutti di mare" data-nl="Zeevruchten" data-de="Meeresfrüchte" data-kr="해산물">Fruits de mer</span></a></li><li><a href="#c-plats"><span data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Plats</span></a></li><li><a href="#c-galettes"><span data-en="Buckwheat Pancakes" data-es="Galettes (trigo sarraceno)" data-it="Galettes (grano saraceno)" data-nl="Galettes (boekweit)" data-de="Galettes (Buchweizen)" data-kr="갈레트 (메밀전병)">Galettes</span></a></li><li><a href="#c-salades"><span data-en="Salads" data-es="Ensaladas" data-it="Insalate" data-nl="Salades" data-de="Salate" data-kr="샐러드">Salades</span></a></li><li><a href="#c-burgers"><span data-en="Burgers" data-es="Hamburguesas" data-it="Hamburger" data-nl="Burgers" data-de="Burger" data-kr="버거">Burgers</span></a></li><li><a href="#c-desserts"><span data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Desserts</span></a></li><li><a href="#c-coupes"><span data-en="Ice Cream Sundaes" data-es="Copas heladas" data-it="Coppe gelato" data-nl="IJscoupes" data-de="Eisbecher" data-kr="아이스크림 쿠프">Coupes glacées</span></a></li><li><a href="#c-crepes"><span data-en="Homemade Crêpes" data-es="Crêpes caseras" data-it="Crêpes fatte in casa" data-nl="Huisgemaakte crêpes" data-de="Hausgemachte Crêpes" data-kr="수제 크레프">Crêpes maison</span></a></li></ul><button class="btn-langue" type="button" popovertarget="langues" data-aria="langue"><i class="drapeau d-fr"></i></button></nav>
+  <div class="carte-corps">
+<section class="cat" id="c-entrees"><h3 data-en="Starters" data-es="Entrantes" data-it="Antipasti" data-nl="Voorgerechten" data-de="Vorspeisen" data-kr="전채 요리">Nos entrées</h3><ul class="plats"><li class="plat"><span class=nom data-en="Norman crispy pastry&lt;small&gt;andouille sausage, apple, camembert&lt;/small&gt;" data-es="Crujiente normando&lt;small&gt;andouille, manzana, camembert&lt;/small&gt;" data-it="Croccante normanno&lt;small&gt;andouille, mela, camembert&lt;/small&gt;" data-nl="Normandisch krokantje&lt;small&gt;andouille, appel, camembert&lt;/small&gt;" data-de="Normannisches Knuspergebäck&lt;small&gt;Andouille, Apfel, Camembert&lt;/small&gt;" data-kr="노르망디식 크루스티앙&lt;small&gt;앙두이유 소시지, 사과, 카망베르 치즈&lt;/small&gt;">Croustillant normand<small>andouille, pomme, camembert</small></span><span class="prix" data-p="12.5">12,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fisherman’s platter&lt;small&gt;2 oysters, whelks, shrimp&lt;/small&gt;" data-es="Plato del pescador&lt;small&gt;2 ostras, bocinas, gambas&lt;/small&gt;" data-it="Piatto del pescatore&lt;small&gt;2 ostriche, lumache di mare, gamberi&lt;/small&gt;" data-nl="Vissersbord&lt;small&gt;2 oesters, wulken, garnalen&lt;/small&gt;" data-de="Fischerteller&lt;small&gt;2 Austern, Wellhornschnecken, Garnelen&lt;/small&gt;" data-kr="어부의 접시&lt;small&gt;굴 2개, 쇠고둥, 새우&lt;/small&gt;">Assiette du pêcheur<small>2 huîtres, bulots, crevettes</small></span><span class="prix" data-p="14.5">14,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Salmon and citrus tartare, chive cream" data-es="Tartar de salmón y cítricos, crema de cebollino" data-it="Tartare di salmone e agrumi, crema all’erba cipollina" data-nl="Tartaar van zalm en citrus, bieslookroom" data-de="Lachs-Zitrus-Tatar, Schnittlauchcreme" data-kr="연어와 시트러스 타르타르, 차이브 크림">Tartare de saumon et agrumes, crème de ciboulette</span><span class="prix" data-p="12.5">12,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fish soup, rouille and croutons" data-es="Sopa de pescado, rouille y picatostes" data-it="Zuppa di pesce, rouille e crostini" data-nl="Vissoep, rouille en croutons" data-de="Fischsuppe, Rouille und Croûtons" data-kr="생선 수프, 루이유와 크루통">Soupe de poisson, rouille et croûtons</span><span class="prix" data-p="12.5">12,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Soup of the day" data-es="Sopa del momento" data-it="Zuppa del momento" data-nl="Soep van het moment" data-de="Suppe des Tages" data-kr="오늘의 수프">Soupe du moment</span><span class="prix" data-p="12.5">12,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Gizzard salad" data-es="Ensalada de mollejas" data-it="Insalata di ventrigli" data-nl="Salade met kippenmaagjes" data-de="Salat mit Geflügelmägen" data-kr="닭 모래집 샐러드">Salade de gésiers</span><span class="prix" data-p="12.5">12,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Beef carpaccio, parmesan shavings and olive oil" data-es="Carpaccio de ternera, virutas de parmesano y aceite de oliva" data-it="Carpaccio di manzo, scaglie di parmigiano e olio d’oliva" data-nl="Rundercarpaccio, Parmezaanschilfers en olijfolie" data-de="Rindercarpaccio, Parmesanspäne und Olivenöl" data-kr="소고기 카르파초, 파르메산 치즈와 올리브유">Carpaccio de bœuf, copeaux de parmesan et huile d’olive</span><span class="prix" data-p="14.5">14,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Mussels gratin with garlic butter" data-es="Mejillones gratinados con mantequilla de ajo" data-it="Cozze gratinate al burro all’aglio" data-nl="Gegratineerde mosselen met knoflookboter" data-de="Überbackene Muscheln mit Knoblauchbutter" data-kr="마늘 버터 홍합 그라탱">Moules gratinées au beurre d’ail</span><span class="prix" data-p="16">16&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Breaded camembert with blueberry jam, salad" data-es="Camembert empanado con mermelada de arándanos, ensalada" data-it="Camembert impanato con confettura di mirtilli, insalata" data-nl="Gepaneerde camembert met bosbessenjam, salade" data-de="Panierter Camembert mit Heidelbeermarmelade, Salat" data-kr="빵가루 입힌 카망베르와 블루베리 잼, 샐러드">Camembert pané et sa confiture de myrtilles, salade</span><span class="prix" data-p="16.5">16,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Chef’s foie gras with calvados, fig jam" data-es="Foie gras del chef al calvados, mermelada de higos" data-it="Foie gras dello chef al calvados, confettura di fichi" data-nl="Foie gras van de chef met calvados, vijgenjam" data-de="Foie gras des Küchenchefs mit Calvados, Feigenmarmelade" data-kr="칼바도스 셰프 푸아그라, 무화과 잼">Foie gras du chef au calvados, confiture de figues</span><span class="prix" data-p="16.5">16,50&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-fruitsdemer"><h3 data-en="Seafood" data-es="Mariscos" data-it="Frutti di mare" data-nl="Zeevruchten" data-de="Meeresfrüchte" data-kr="해산물">Nos fruits de mer</h3><ul class="plats"><li class="plat plat-v"><span class=nom data-en="Our oysters" data-es="Nuestras ostras" data-it="Le nostre ostriche" data-nl="Onze oesters" data-de="Unsere Austern" data-kr="굴">Nos huîtres</span><ul class="variantes"><li><span data-en="6 oysters" data-es="6 ostras" data-it="6 ostriche" data-nl="6 stuks" data-de="6 Stück" data-kr="6개">par 6</span><span class="prix" data-p="14">14&nbsp;€</span></li><li><span data-en="9 oysters" data-es="9 ostras" data-it="9 ostriche" data-nl="9 stuks" data-de="9 Stück" data-kr="9개">par 9</span><span class="prix" data-p="19">19&nbsp;€</span></li><li><span data-en="12 oysters" data-es="12 ostras" data-it="12 ostriche" data-nl="12 stuks" data-de="12 Stück" data-kr="12개">par 12</span><span class="prix" data-p="24">24&nbsp;€</span></li></ul></li>
+<li class="plat"><span class=nom data-en="6 oysters gratin with champagne cream" data-es="6 ostras gratinadas con crema de champán" data-it="6 ostriche gratinate con crema di champagne" data-nl="6 gegratineerde oesters met champagneroom" data-de="6 überbackene Austern mit Champagnersahne" data-kr="샴페인 크림 그라탱 굴 6개">6 huîtres gratinées à la crème de champagne</span><span class="prix" data-p="16.5">16,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Plate of 12 whelks" data-es="Plato de 12 bocinas" data-it="Piatto di 12 lumache di mare" data-nl="Bord met 12 wulken" data-de="Teller mit 12 Wellhornschnecken" data-kr="쇠고둥 12개 접시">Assiette de 12 bulots</span><span class="prix" data-p="13.5">13,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Plate of 12 shrimp" data-es="Plato de 12 gambas" data-it="Piatto di 12 gamberi" data-nl="Bord met 12 garnalen" data-de="Teller mit 12 Garnelen" data-kr="새우 12마리 접시">Assiette de 12 crevettes</span><span class="prix" data-p="13.5">13,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fisherman’s platter&lt;small&gt;2 oysters, whelks, shrimp&lt;/small&gt;" data-es="Plato del pescador&lt;small&gt;2 ostras, bocinas, gambas&lt;/small&gt;" data-it="Piatto del pescatore&lt;small&gt;2 ostriche, lumache di mare, gamberi&lt;/small&gt;" data-nl="Vissersbord&lt;small&gt;2 oesters, wulken, garnalen&lt;/small&gt;" data-de="Fischerteller&lt;small&gt;2 Austern, Wellhornschnecken, Garnelen&lt;/small&gt;" data-kr="어부의 접시&lt;small&gt;굴 2개, 쇠고둥, 새우&lt;/small&gt;">Assiette du pêcheur<small>2 huîtres, bulots, crevettes</small></span><span class="prix" data-p="14.5">14,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fresh seafood platter&lt;small&gt;6 oysters, 8 whelks, 8 shrimp&lt;/small&gt;" data-es="Plato frescura&lt;small&gt;6 ostras, 8 bocinas, 8 gambas&lt;/small&gt;" data-it="Piatto freschezza&lt;small&gt;6 ostriche, 8 lumache di mare, 8 gamberi&lt;/small&gt;" data-nl="Verse zeevruchtenschotel&lt;small&gt;6 oesters, 8 wulken, 8 garnalen&lt;/small&gt;" data-de="Frische-Teller&lt;small&gt;6 Austern, 8 Wellhornschnecken, 8 Garnelen&lt;/small&gt;" data-kr="신선함의 접시&lt;small&gt;굴 6개, 쇠고둥 8개, 새우 8마리&lt;/small&gt;">Assiette fraîcheur<small>6 huîtres, 8 bulots, 8 crevettes</small></span><span class="prix" data-p="27">27&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-plats"><h3 data-en="Main Courses" data-es="Platos" data-it="Piatti" data-nl="Hoofdgerechten" data-de="Hauptgerichte" data-kr="메인 요리">Nos plats</h3><h4 data-en="From the sea" data-es="Del mar" data-it="Dal mare" data-nl="Uit de zee" data-de="Aus dem Meer" data-kr="해산물">Côté mer</h4><ul class="plats"><li class="plat"><span class=nom data-en="Mussels and fries&lt;small&gt;marinière, cream, camembert, roquefort or chorizo&lt;/small&gt;" data-es="Mejillones con patatas fritas&lt;small&gt;marinera, nata, camembert, roquefort o chorizo&lt;/small&gt;" data-it="Cozze e patatine&lt;small&gt;alla marinara, panna, camembert, roquefort o chorizo&lt;/small&gt;" data-nl="Mosselen met friet&lt;small&gt;marinière, room, camembert, roquefort of chorizo&lt;/small&gt;" data-de="Muscheln mit Pommes&lt;small&gt;Marinière, Sahne, Camembert, Roquefort oder Chorizo&lt;/small&gt;" data-kr="홍합과 감자튀김&lt;small&gt;마리니에르, 크림, 카망베르, 로크포르 또는 초리소&lt;/small&gt;">Moules, frites<small>marinière, crème, camembert, roquefort ou chorizo</small></span><span class="prix" data-p="16.5">16,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fish matelote&lt;small&gt;salmon, sea bass, scallops, creamed leeks, crushed potatoes&lt;/small&gt;" data-es="Matelote de pescados&lt;small&gt;salmón, lubina, vieiras, fondue de puerros, patatas machacadas&lt;/small&gt;" data-it="Matelote di pesce&lt;small&gt;salmone, branzino, capesante, porri stufati, schiacciata di patate&lt;/small&gt;" data-nl="Vismatelote&lt;small&gt;zalm, zeebaars, sint-jakobsschelpen, gestoofde prei, geplette aardappelen&lt;/small&gt;" data-de="Fisch-Matelote&lt;small&gt;Lachs, Wolfsbarsch, Jakobsmuscheln, geschmorter Lauch, Kartoffelstampf&lt;/small&gt;" data-kr="생선 마틀로트&lt;small&gt;연어, 농어, 가리비, 대파 퐁뒤, 으깬 감자&lt;/small&gt;">Matelote de poissons<small>saumon, bar, noix de Saint-Jacques, fondue de poireaux, écrasé de pommes de terre</small></span><span class="prix" data-p="28">28&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Pan-fried scallops, risotto and seasonal vegetables" data-es="Salteado de vieiras, risotto y verduras de temporada" data-it="Capesante in padella, risotto e verdure di stagione" data-nl="Gebakken sint-jakobsschelpen, risotto en seizoensgroenten" data-de="Gebratene Jakobsmuscheln, Risotto und Gemüse der Saison" data-kr="가리비 팬 구이, 리소토와 제철 채소">Poêlée de Saint-Jacques, risotto et légumes de saison</span><span class="prix" data-p="28">28&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Sea bass fillet with fennel, crushed potatoes" data-es="Filete de lubina con hinojo, patatas machacadas" data-it="Filetto di branzino al finocchio, schiacciata di patate" data-nl="Zeebaarsfilet met venkel, geplette aardappelen" data-de="Wolfsbarschfilet mit Fenchel, Kartoffelstampf" data-kr="펜넬을 곁들인 농어 필레, 으깬 감자">Filet de bar au fenouil, écrasé de pommes de terre</span><span class="prix" data-p="27">27&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fish brandade, salad" data-es="Brandada de pescado, ensalada" data-it="Brandade di pesce, insalata" data-nl="Visbrandade, salade" data-de="Fisch-Brandade, Salat" data-kr="생선 브랑다드, 샐러드">Brandade de poisson, salade</span><span class="prix" data-p="21">21&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Salmon linguine, cream sauce" data-es="Linguine con salmón, salsa de nata" data-it="Linguine al salmone, salsa alla panna" data-nl="Linguine met zalm, roomsaus" data-de="Linguine mit Lachs, Sahnesauce" data-kr="연어 링귀니, 크림 소스">Linguine au saumon, sauce crème</span><span class="prix" data-p="21">21&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Fish &amp; chips" data-es="Fish &amp; chips" data-it="Fish &amp; chips" data-nl="Fish &amp; chips" data-de="Fish &amp; Chips" data-kr="피시 앤 칩스">Fish & chips</span><span class="prix" data-p="16.5">16,50&nbsp;€</span></li></ul><h4 data-en="From the land" data-es="De la tierra" data-it="Dalla terra" data-nl="Van het land" data-de="Vom Land" data-kr="육류">Côté terre</h4><ul class="plats"><li class="plat"><span class=nom data-en="Mini-chef’s &quot;Crevette cocorico&quot;&lt;small&gt;chicken ballotine stuffed with pan-fried shrimp, risotto and meat jus&lt;/small&gt;" data-es="&quot;Crevette cocorico&quot; del mini chef&lt;small&gt;balotina de ave rellena de gambas salteadas, risotto y jugo de carne&lt;/small&gt;" data-it="&quot;Crevette cocorico&quot; del mini chef&lt;small&gt;ballottina di pollo farcita di gamberi saltati, risotto e fondo di carne&lt;/small&gt;" data-nl="&quot;Crevette cocorico&quot; van de mini-chef&lt;small&gt;kipballotine gevuld met gebakken garnalen, risotto en vleesjus&lt;/small&gt;" data-de="&quot;Crevette cocorico&quot; des Mini-Kochs&lt;small&gt;Hähnchen-Ballotine mit gebratenen Garnelen gefüllt, Risotto und Fleischjus&lt;/small&gt;" data-kr="꼬마 셰프의 &#x27;크레베트 코코리코&#x27;&lt;small&gt;새우를 채운 닭고기 발로틴, 리소토와 육즙 소스&lt;/small&gt;">Crevette cocorico du mini-chef<small>ballotine de volaille farcie aux crevettes poêlées, risotto et jus de viande</small></span><span class="prix" data-p="28">28&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Ribeye steak, pepper sauce, fries and salad" data-es="Entrecot, salsa de pimienta, patatas fritas y ensalada" data-it="Entrecôte, salsa al pepe, patatine e insalata" data-nl="Entrecote, pepersaus, friet en salade" data-de="Entrecôte, Pfeffersauce, Pommes und Salat" data-kr="앙트레코트, 후추 소스, 감자튀김과 샐러드">Entrecôte, sauce au poivre, frites et salade</span><span class="prix" data-p="27">27&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Lamb shank, honey and rosemary, crushed potatoes" data-es="Codillo de cordero con miel y romero, patatas machacadas" data-it="Stinco d’agnello con miele e rosmarino, schiacciata di patate" data-nl="Lamsschenkel met honing en rozemarijn, geplette aardappelen" data-de="Lammhaxe mit Honig und Rosmarin, Kartoffelstampf" data-kr="꿀과 로즈마리 양 정강이살, 으깬 감자">Souris d’agneau, miel et romarin, écrasé de pommes de terre</span><span class="prix" data-p="27">27&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Butcher’s cut, pepper sauce, fries" data-es="Pieza del carnicero, salsa de pimienta, patatas fritas" data-it="Taglio del macellaio, salsa al pepe, patatine" data-nl="Stuk van de slager, pepersaus, friet" data-de="Stück vom Metzger, Pfeffersauce, Pommes" data-kr="정육점 특선 부위, 후추 소스, 감자튀김">Pièce du boucher, sauce au poivre, frites</span><span class="prix" data-p="21">21&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Norman-style glazed chicken fillet, linguine" data-es="Filete de pollo laqueado a la normanda, linguine" data-it="Filetto di pollo laccato alla normanna, linguine" data-nl="Gelakte kipfilet op Normandische wijze, linguine" data-de="Glasiertes Hähnchenfilet nach normannischer Art, Linguine" data-kr="노르망디식 윤기 나는 닭가슴살, 링귀니">Filet de poulet laqué à la normande, linguine</span><span class="prix" data-p="21">21&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-galettes"><h3 data-en="Buckwheat Pancakes" data-es="Galettes (trigo sarraceno)" data-it="Galettes (grano saraceno)" data-nl="Galettes (boekweit)" data-de="Galettes (Buchweizen)" data-kr="갈레트 (메밀전병)">Nos galettes</h3><ul class="plats"><li class="plat"><span class=nom data-en="Complète&lt;small&gt;ham, egg, cheese&lt;/small&gt;" data-es="Complète&lt;small&gt;jamón, huevo, queso&lt;/small&gt;" data-it="Complète&lt;small&gt;prosciutto, uovo, formaggio&lt;/small&gt;" data-nl="Complète&lt;small&gt;ham, ei, kaas&lt;/small&gt;" data-de="Complète&lt;small&gt;Schinken, Ei, Käse&lt;/small&gt;" data-kr="콩플레트&lt;small&gt;햄, 달걀, 치즈&lt;/small&gt;">Complète<small>jambon, œuf, fromage</small></span><span class="prix" data-p="14">14&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Normande&lt;small&gt;andouille sausage, camembert, cream&lt;/small&gt;" data-es="Normande&lt;small&gt;andouille, camembert, nata&lt;/small&gt;" data-it="Normande&lt;small&gt;andouille, camembert, panna&lt;/small&gt;" data-nl="Normande&lt;small&gt;andouille, camembert, room&lt;/small&gt;" data-de="Normande&lt;small&gt;Andouille, Camembert, Sahne&lt;/small&gt;" data-kr="노르망드&lt;small&gt;앙두이유 소시지, 카망베르, 크림&lt;/small&gt;">Normande<small>andouille, camembert, crème</small></span><span class="prix" data-p="16">16&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Veggie&lt;small&gt;creamed leeks, seasonal vegetables&lt;/small&gt;" data-es="Veggie&lt;small&gt;fondue de puerros, verduras de temporada&lt;/small&gt;" data-it="Veggie&lt;small&gt;porri stufati, verdure di stagione&lt;/small&gt;" data-nl="Veggie&lt;small&gt;gestoofde prei, seizoensgroenten&lt;/small&gt;" data-de="Veggie&lt;small&gt;geschmorter Lauch, Gemüse der Saison&lt;/small&gt;" data-kr="베지&lt;small&gt;대파 퐁뒤, 제철 채소&lt;/small&gt;">Veggie<small>fondue de poireaux, légumes de saison</small></span><span class="prix" data-p="16">16&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Honfleuraise&lt;small&gt;scallops, creamed leeks, cream&lt;/small&gt;" data-es="Honfleuraise&lt;small&gt;vieiras, fondue de puerros, nata&lt;/small&gt;" data-it="Honfleuraise&lt;small&gt;capesante, porri stufati, panna&lt;/small&gt;" data-nl="Honfleuraise&lt;small&gt;sint-jakobsschelpen, gestoofde prei, room&lt;/small&gt;" data-de="Honfleuraise&lt;small&gt;Jakobsmuscheln, geschmorter Lauch, Sahne&lt;/small&gt;" data-kr="옹플뢰르식&lt;small&gt;가리비, 대파 퐁뒤, 크림&lt;/small&gt;">Honfleuraise<small>noix de Saint-Jacques, fondue de poireaux, crème</small></span><span class="prix" data-p="21">21&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-salades"><h3 data-en="Salads" data-es="Ensaladas" data-it="Insalate" data-nl="Salades" data-de="Salate" data-kr="샐러드">Nos salades</h3><ul class="plats"><li class="plat"><span class=nom data-en="Caesar&lt;small&gt;breaded chicken, tomatoes, parmesan shavings, Caesar dressing&lt;/small&gt;" data-es="César&lt;small&gt;pollo empanado, tomates, virutas de parmesano, salsa César&lt;/small&gt;" data-it="Caesar&lt;small&gt;pollo impanato, pomodori, scaglie di parmigiano, salsa Caesar&lt;/small&gt;" data-nl="Caesar&lt;small&gt;gepaneerde kip, tomaten, Parmezaanschilfers, caesardressing&lt;/small&gt;" data-de="Caesar&lt;small&gt;panierte Hähnchenbrust, Tomaten, Parmesanspäne, Caesar-Dressing&lt;/small&gt;" data-kr="시저&lt;small&gt;빵가루 입힌 닭고기, 토마토, 파르메산 치즈, 시저 드레싱&lt;/small&gt;">César<small>poulet pané, tomates, copeaux de parmesan, sauce César</small></span><span class="prix" data-p="16.5">16,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Veggie&lt;small&gt;bell pepper, grated carrots, tomatoes&lt;/small&gt;" data-es="Veggie&lt;small&gt;pimiento, zanahoria rallada, tomates&lt;/small&gt;" data-it="Veggie&lt;small&gt;peperone, carote grattugiate, pomodori&lt;/small&gt;" data-nl="Veggie&lt;small&gt;paprika, geraspte wortel, tomaten&lt;/small&gt;" data-de="Veggie&lt;small&gt;Paprika, geraspelte Karotten, Tomaten&lt;/small&gt;" data-kr="베지&lt;small&gt;파프리카, 채 썬 당근, 토마토&lt;/small&gt;">Veggie<small>poivron, carottes râpées, tomates</small></span><span class="prix" data-p="16">16&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Matelote&lt;small&gt;shrimp, salmon, grated carrots&lt;/small&gt;" data-es="Matelote&lt;small&gt;gambas, salmón, zanahoria rallada&lt;/small&gt;" data-it="Matelote&lt;small&gt;gamberi, salmone, carote grattugiate&lt;/small&gt;" data-nl="Matelote&lt;small&gt;garnalen, zalm, geraspte wortel&lt;/small&gt;" data-de="Matelote&lt;small&gt;Garnelen, Lachs, geraspelte Karotten&lt;/small&gt;" data-kr="마틀로트&lt;small&gt;새우, 연어, 채 썬 당근&lt;/small&gt;">Matelote<small>crevettes, saumon, carottes râpées</small></span><span class="prix" data-p="21">21&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-burgers"><h3 data-en="Burgers" data-es="Hamburguesas" data-it="Hamburger" data-nl="Burgers" data-de="Burger" data-kr="버거">Nos burgers</h3><ul class="plats"><li class="plat"><span class=nom data-en="Norman&lt;small&gt;beef patty, camembert, lettuce, tomato, onion&lt;/small&gt;" data-es="Normando&lt;small&gt;carne picada, camembert, lechuga, tomate, cebolla&lt;/small&gt;" data-it="Normanno&lt;small&gt;hamburger di manzo, camembert, insalata, pomodoro, cipolla&lt;/small&gt;" data-nl="Normandisch&lt;small&gt;rundvleesburger, camembert, sla, tomaat, ui&lt;/small&gt;" data-de="Normannisch&lt;small&gt;Rindfleisch-Patty, Camembert, Salat, Tomate, Zwiebel&lt;/small&gt;" data-kr="노르망디&lt;small&gt;소고기 패티, 카망베르, 양상추, 토마토, 양파&lt;/small&gt;">Normand<small>steak haché, camembert, salade, tomate, oignon</small></span><span class="prix" data-p="18.5">18,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Chicken&lt;small&gt;breaded chicken, lettuce, tomato, onion&lt;/small&gt;" data-es="Chicken&lt;small&gt;pollo empanado, lechuga, tomate, cebolla&lt;/small&gt;" data-it="Chicken&lt;small&gt;pollo impanato, insalata, pomodoro, cipolla&lt;/small&gt;" data-nl="Chicken&lt;small&gt;gepaneerde kip, sla, tomaat, ui&lt;/small&gt;" data-de="Chicken&lt;small&gt;paniertes Hähnchen, Salat, Tomate, Zwiebel&lt;/small&gt;" data-kr="치킨&lt;small&gt;빵가루 입힌 닭고기, 양상추, 토마토, 양파&lt;/small&gt;">Chicken<small>poulet pané, salade, tomate, oignon</small></span><span class="prix" data-p="18.5">18,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Veggie&lt;small&gt;plant-based patty, camembert, lettuce, tomato, onion&lt;/small&gt;" data-es="Veggie&lt;small&gt;hamburguesa vegetal, camembert, lechuga, tomate, cebolla&lt;/small&gt;" data-it="Veggie&lt;small&gt;burger vegetale, camembert, insalata, pomodoro, cipolla&lt;/small&gt;" data-nl="Veggie&lt;small&gt;plantaardige burger, camembert, sla, tomaat, ui&lt;/small&gt;" data-de="Veggie&lt;small&gt;pflanzliches Patty, Camembert, Salat, Tomate, Zwiebel&lt;/small&gt;" data-kr="베지&lt;small&gt;식물성 패티, 카망베르, 양상추, 토마토, 양파&lt;/small&gt;">Veggie<small>steak végétal, camembert, salade, tomate, oignon</small></span><span class="prix" data-p="18.5">18,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Rossini&lt;small&gt;beef patty, foie gras, camembert, lettuce, tomato, onion&lt;/small&gt;" data-es="Rossini&lt;small&gt;carne picada, foie gras, camembert, lechuga, tomate, cebolla&lt;/small&gt;" data-it="Rossini&lt;small&gt;hamburger di manzo, foie gras, camembert, insalata, pomodoro, cipolla&lt;/small&gt;" data-nl="Rossini&lt;small&gt;rundvleesburger, foie gras, camembert, sla, tomaat, ui&lt;/small&gt;" data-de="Rossini&lt;small&gt;Rindfleisch-Patty, Foie gras, Camembert, Salat, Tomate, Zwiebel&lt;/small&gt;" data-kr="로시니&lt;small&gt;소고기 패티, 푸아그라, 카망베르, 양상추, 토마토, 양파&lt;/small&gt;">Rossini<small>steak haché, foie gras, camembert, salade, tomate, oignon</small></span><span class="prix" data-p="24.5">24,50&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-desserts"><h3 data-en="Desserts" data-es="Postres" data-it="Dessert" data-nl="Desserts" data-de="Desserts" data-kr="디저트">Nos desserts</h3><ul class="plats"><li class="plat"><span class=nom data-en="Plate of 3 Norman cheeses" data-es="Plato de 3 quesos normandos" data-it="Piatto di 3 formaggi normanni" data-nl="Bord met 3 Normandische kazen" data-de="Teller mit 3 normannischen Käsesorten" data-kr="노르망디 치즈 3종 접시">Assiette de 3 fromages normands</span><span class="prix" data-p="9">9&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Brioche French toast, salted butter caramel and vanilla ice cream" data-es="Brioche perdida, caramelo de mantequilla salada y helado de vainilla" data-it="Brioche perduta, caramello al burro salato e gelato alla vaniglia" data-nl="Briochewentelteefje, gezouten boterkaramel en vanille-ijs" data-de="Brioche-Arme-Ritter, Salzbutterkaramell und Vanilleeis" data-kr="브리오슈 프렌치토스트, 솔티드 버터 캐러멜과 바닐라 아이스크림">Brioche perdue, caramel beurre salé et glace vanille</span><span class="prix" data-p="9">9&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Chocolate mousse" data-es="Mousse de chocolate" data-it="Mousse al cioccolato" data-nl="Chocolademousse" data-de="Schokoladenmousse" data-kr="초콜릿 무스">Mousse au chocolat</span><span class="prix" data-p="9">9&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Crème brûlée" data-es="Crème brûlée" data-it="Crème brûlée" data-nl="Crème brûlée" data-de="Crème brûlée" data-kr="크렘 브륄레">Crème brûlée</span><span class="prix" data-p="9">9&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Chef’s profiterole" data-es="Profiterol del chef" data-it="Profiterole dello chef" data-nl="Profiterole van de chef" data-de="Profiterole des Küchenchefs" data-kr="셰프의 프로피테롤">Profiterole du chef</span><span class="prix" data-p="11">11&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Coffee with mini desserts" data-es="Café con mini postres" data-it="Caffè con mini dessert" data-nl="Koffie met mini-desserts" data-de="Kaffee mit Mini-Desserts" data-kr="커피와 미니 디저트">Café gourmand</span><span class="prix" data-p="11">11&nbsp;€</span></li></ul></section>
+<section class="cat" id="c-coupes"><h3 data-en="Ice Cream Sundaes" data-es="Copas heladas" data-it="Coppe gelato" data-nl="IJscoupes" data-de="Eisbecher" data-kr="아이스크림 쿠프">Nos coupes glacées</h3><ul class="plats"><li class="plat"><span class=nom data-en="Dame blanche&lt;small&gt;vanilla ice cream, chocolate sauce, whipped cream&lt;/small&gt;" data-es="Dame blanche&lt;small&gt;helado de vainilla, salsa de chocolate, nata montada&lt;/small&gt;" data-it="Dame blanche&lt;small&gt;gelato alla vaniglia, salsa al cioccolato, panna montata&lt;/small&gt;" data-nl="Dame blanche&lt;small&gt;vanille-ijs, chocoladesaus, slagroom&lt;/small&gt;" data-de="Dame blanche&lt;small&gt;Vanilleeis, Schokoladensauce, Schlagsahne&lt;/small&gt;" data-kr="담 블랑슈&lt;small&gt;바닐라 아이스크림, 초콜릿 소스, 휘핑크림&lt;/small&gt;">Dame blanche<small>glace vanille, sauce chocolat, crème fouettée</small></span><span class="prix" data-p="10">10&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Chocolate liégeois&lt;small&gt;chocolate ice cream, chocolate sauce, whipped cream&lt;/small&gt;" data-es="Chocolate liégeois&lt;small&gt;helado de chocolate, salsa de chocolate, nata montada&lt;/small&gt;" data-it="Cioccolato liégeois&lt;small&gt;gelato al cioccolato, salsa al cioccolato, panna montata&lt;/small&gt;" data-nl="Chocolade liégeois&lt;small&gt;chocolade-ijs, chocoladesaus, slagroom&lt;/small&gt;" data-de="Schokolade liégeois&lt;small&gt;Schokoladeneis, Schokoladensauce, Schlagsahne&lt;/small&gt;" data-kr="쇼콜라 리에주아&lt;small&gt;초콜릿 아이스크림, 초콜릿 소스, 휘핑크림&lt;/small&gt;">Chocolat liégeois<small>glace chocolat, sauce chocolat, crème fouettée</small></span><span class="prix" data-p="10">10&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Caramel liégeois&lt;small&gt;caramel ice cream, caramel sauce, whipped cream&lt;/small&gt;" data-es="Caramelo liégeois&lt;small&gt;helado de caramelo, salsa de caramelo, nata montada&lt;/small&gt;" data-it="Caramello liégeois&lt;small&gt;gelato al caramello, salsa al caramello, panna montata&lt;/small&gt;" data-nl="Karamel liégeois&lt;small&gt;karamelijs, karamelsaus, slagroom&lt;/small&gt;" data-de="Karamell liégeois&lt;small&gt;Karamelleis, Karamellsauce, Schlagsahne&lt;/small&gt;" data-kr="캐러멜 리에주아&lt;small&gt;캐러멜 아이스크림, 캐러멜 소스, 휘핑크림&lt;/small&gt;">Caramel liégeois<small>glace caramel, sauce caramel, crème fouettée</small></span><span class="prix" data-p="10">10&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Coffee liégeois&lt;small&gt;coffee ice cream, coffee, whipped cream&lt;/small&gt;" data-es="Café liégeois&lt;small&gt;helado de café, café, nata montada&lt;/small&gt;" data-it="Caffè liégeois&lt;small&gt;gelato al caffè, caffè, panna montata&lt;/small&gt;" data-nl="Koffie liégeois&lt;small&gt;koffie-ijs, koffie, slagroom&lt;/small&gt;" data-de="Kaffee liégeois&lt;small&gt;Kaffeeeis, Kaffee, Schlagsahne&lt;/small&gt;" data-kr="카페 리에주아&lt;small&gt;커피 아이스크림, 커피, 휘핑크림&lt;/small&gt;">Café liégeois<small>glace café, café, crème fouettée</small></span><span class="prix" data-p="10">10&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Colonel&lt;small&gt;lemon ice cream, vodka&lt;/small&gt;" data-es="Colonel&lt;small&gt;helado de limón, vodka&lt;/small&gt;" data-it="Colonel&lt;small&gt;gelato al limone, vodka&lt;/small&gt;" data-nl="Colonel&lt;small&gt;citroenijs, wodka&lt;/small&gt;" data-de="Colonel&lt;small&gt;Zitroneneis, Wodka&lt;/small&gt;" data-kr="콜로넬&lt;small&gt;레몬 아이스크림, 보드카&lt;/small&gt;">Colonel<small>glace citron, vodka</small></span><span class="prix" data-p="11">11&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Normande&lt;small&gt;apple ice cream, calvados&lt;/small&gt;" data-es="Normande&lt;small&gt;helado de manzana, calvados&lt;/small&gt;" data-it="Normande&lt;small&gt;gelato alla mela, calvados&lt;/small&gt;" data-nl="Normande&lt;small&gt;appelijs, calvados&lt;/small&gt;" data-de="Normande&lt;small&gt;Apfeleis, Calvados&lt;/small&gt;" data-kr="노르망드&lt;small&gt;사과 아이스크림, 칼바도스&lt;/small&gt;">Normande<small>glace pomme, calvados</small></span><span class="prix" data-p="11">11&nbsp;€</span></li>
+<li class="plat plat-v"><span class=nom data-en="Ice cream by the scoop&lt;small&gt;vanilla, chocolate, caramel, coffee, strawberry, apple, lemon&lt;/small&gt;" data-es="Bolas de helado&lt;small&gt;vainilla, chocolate, caramelo, café, fresa, manzana, limón&lt;/small&gt;" data-it="Palline di gelato&lt;small&gt;vaniglia, cioccolato, caramello, caffè, fragola, mela, limone&lt;/small&gt;" data-nl="Bolletjes ijs&lt;small&gt;vanille, chocolade, karamel, koffie, aardbei, appel, citroen&lt;/small&gt;" data-de="Eiskugeln&lt;small&gt;Vanille, Schokolade, Karamell, Kaffee, Erdbeere, Apfel, Zitrone&lt;/small&gt;" data-kr="스쿱 아이스크림&lt;small&gt;바닐라, 초콜릿, 캐러멜, 커피, 딸기, 사과, 레몬&lt;/small&gt;">Boules de glace<small>vanille, chocolat, caramel, café, fraise, pomme, citron</small></span><ul class="variantes"><li><span data-en="1 scoop" data-es="1 bola" data-it="1 pallina" data-nl="1 bol" data-de="1 Kugel" data-kr="1스쿱">1 boule</span><span class="prix" data-p="3.2">3,20&nbsp;€</span></li><li><span data-en="2 scoops" data-es="2 bolas" data-it="2 palline" data-nl="2 bollen" data-de="2 Kugeln" data-kr="2스쿱">2 boules</span><span class="prix" data-p="5.5">5,50&nbsp;€</span></li><li><span data-en="3 scoops" data-es="3 bolas" data-it="3 palline" data-nl="3 bollen" data-de="3 Kugeln" data-kr="3스쿱">3 boules</span><span class="prix" data-p="8">8&nbsp;€</span></li></ul></li></ul></section>
+<section class="cat" id="c-crepes"><h3 data-en="Homemade Crêpes" data-es="Crêpes caseras" data-it="Crêpes fatte in casa" data-nl="Huisgemaakte crêpes" data-de="Hausgemachte Crêpes" data-kr="수제 크레프">Nos crêpes maison</h3><ul class="plats"><li class="plat"><span class=nom data-en="Plain or sugar" data-es="Natural o con azúcar" data-it="Naturale o con zucchero" data-nl="Naturel of met suiker" data-de="Pur oder mit Zucker" data-kr="플레인 또는 설탕">Nature ou sucre</span><span class="prix" data-p="5">5&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Butter and sugar, or lemon" data-es="Mantequilla y azúcar, o limón" data-it="Burro e zucchero, o limone" data-nl="Boter en suiker, of citroen" data-de="Butter und Zucker, oder Zitrone" data-kr="버터 설탕 또는 레몬">Beurre sucre ou citron</span><span class="prix" data-p="5.5">5,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Homemade chocolate / Homemade salted butter caramel / Nutella / Jam" data-es="Chocolate casero / Caramelo de mantequilla salada casero / Nutella / Mermelada" data-it="Cioccolato fatto in casa / Caramello al burro salato fatto in casa / Nutella / Confettura" data-nl="Huisgemaakte chocolade / Huisgemaakte gezouten boterkaramel / Nutella / Jam" data-de="Hausgemachte Schokolade / Hausgemachtes Salzbutterkaramell / Nutella / Marmelade" data-kr="수제 초콜릿 / 수제 솔티드 버터 캐러멜 / 누텔라 / 잼">Chocolat maison / Caramel beurre salé maison / Nutella / Confiture</span><span class="prix" data-p="6.2">6,20&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Extra whipped cream" data-es="Suplemento de nata montada" data-it="Supplemento panna montata" data-nl="Extra slagroom" data-de="Extra Schlagsahne" data-kr="휘핑크림 추가">Supplément crème fouettée</span><span class="prix" data-p="1.5">1,50&nbsp;€</span></li>
+<li class="plat"><span class=nom data-en="Extra scoop of ice cream" data-es="Suplemento bola de helado" data-it="Supplemento pallina di gelato" data-nl="Extra bol ijs" data-de="Extra Kugel Eis" data-kr="아이스크림 1스쿱 추가">Supplément boule de glace</span><span class="prix" data-p="2">2&nbsp;€</span></li></ul></section>
 
-    <!-- SECTION INFOS PRATIQUES / CONTACT & RÉSERVATION -->
-    <section class="info-section container" id="contact">
-        <h2>Informations & Réservations</h2>
-        <div class="info-layout">
-            <div class="info-text-col">
-                <div class="info-block">
-                    <h3>Nous trouver</h3>
-                    <p>96 Quai Sainte-Catherine<br>4 Rue du Dauphin<br>14600 Honfleur</p>
-                    <a href="https://www.google.com/maps/dir/?api=1&destination=96+Quai+Sainte-Catherine%2C+14600+Honfleur" class="link-route-btn" target="_blank" rel="noopener">Itinéraire</a>
-                </div>
+    <p class="carte-note" data-en="All prices are in euros, service included." data-es="Todos nuestros precios están en euros, servicio incluido." data-it="Tutti i prezzi sono in euro, servizio incluso." data-nl="Al onze prijzen zijn in euro, bediening inbegrepen." data-de="Alle Preise in Euro, Bedienung inbegriffen." data-kr="모든 가격은 유로이며 봉사료가 포함되어 있습니다.">Tous nos tarifs sont en euros, service compris.</p>
+  </div>
+</section>
 
-                <div class="info-divider">❖ ❖ ❖</div>
+<section class="places">
+  <h2 data-en="On the terrace or upstairs" data-es="En la terraza o en el piso superior" data-it="In terrazza o al piano superiore" data-nl="Op het terras of op de verdieping" data-de="Auf der Terrasse oder im Obergeschoss" data-kr="테라스 또는 위층 홀">En terrasse ou à l’étage</h2>
+  <div class="places-grille">
+    <article>
+      <img src="img/facade-1100.webp" srcset="img/facade-640.webp 640w, img/facade-1100.webp 1100w" sizes="(max-width: 700px) 100vw, 50vw" width="1100" height="968" loading="lazy" alt="Terrasse devant la devanture jaune de La Matelote" data-alt="facade">
+      <h3 data-en="The terrace" data-es="La terraza" data-it="La terrazza" data-nl="Het terras" data-de="Die Terrasse" data-kr="테라스">La terrasse</h3>
+      <p data-en="Heated and facing the boats. No bookings on the terrace: just come along." data-es="Con calefacción y frente a los barcos. En la terraza no se reserva: basta con venir." data-it="Riscaldata e di fronte alle barche. In terrazza non si prenota: basta venire." data-nl="Verwarmd en met zicht op de boten. Reserveren kan hier niet: kom gewoon langs." data-de="Beheizt und mit Blick auf die Boote. Hier wird nicht reserviert: Kommen Sie einfach vorbei." data-kr="난방이 되며 배가 보이는 자리입니다. 테라스는 예약 없이 바로 오시면 됩니다.">Chauffée, face aux bateaux. Pas de réservation en terrasse : il suffit de venir.</p>
+    </article>
+    <article>
+      <img src="img/salle-1100.webp" srcset="img/salle-640.webp 640w, img/salle-1100.webp 1100w" sizes="(max-width: 700px) 100vw, 50vw" width="1100" height="968" loading="lazy" alt="Salle du restaurant, tables dressées en rouge et blanc" data-alt="salle">
+      <h3 data-en="The upstairs dining room" data-es="La sala del piso superior" data-it="La sala al piano superiore" data-nl="De eetzaal op de verdieping" data-de="Der Speisesaal im Obergeschoss" data-kr="위층 홀">La salle à l’étage</h3>
+      <p data-en="Booking required, whatever the size of your party: we welcome groups of all sizes." data-es="Con reserva, sea cual sea el número de comensales: nos adaptamos a todos los grupos." data-it="Su prenotazione, qualunque sia il numero di ospiti: ci adattiamo a tutti i gruppi." data-nl="Op reservering, ongeacht het aantal gasten: wij passen ons aan elke groep aan." data-de="Mit Reservierung, ganz gleich, wie groß Ihre Gruppe ist: Wir richten uns nach Ihnen." data-kr="예약제로 운영되며, 인원수에 상관없이 예약하실 수 있습니다. 단체 손님도 환영합니다.">Sur réservation, quel que soit le nombre de convives : nous nous adaptons à tous les groupes.</p>
+      <a class="btn btn-trait" href="#venir" data-en="Book a table" data-es="Reservar una mesa" data-it="Prenotare un tavolo" data-nl="Een tafel reserveren" data-de="Einen Tisch reservieren" data-kr="테이블 예약">Réserver une table</a>
+    </article>
+  </div>
+</section>
 
-                <div class="info-block">
-                    <h3>Horaires d'ouverture</h3>
-                    <p>Lundi au Dimanche : 10h00 - 22h00<br><em>Fermé le mardi</em></p>
-                </div>
+<span id="contact"></span>
+<section class="venir" id="venir">
+  <div class="venir-resa">
+    <h2 data-en="Book a table" data-es="Reservar una mesa" data-it="Prenotare un tavolo" data-nl="Een tafel reserveren" data-de="Einen Tisch reservieren" data-kr="테이블 예약">Réserver une table</h2>
+    <a class="grand-tel tel" href="tel:+33981287611">09 81 28 76 11</a>
+    <p data-en="For the upstairs dining room only." data-es="Solo para la sala del piso superior." data-it="Solo per la sala al piano superiore." data-nl="Alleen voor de eetzaal op de verdieping." data-de="Nur für den Speisesaal im Obergeschoss." data-kr="위층 홀만 예약 가능합니다.">Pour la salle à l’étage uniquement.</p>
+    <div class="boutons">
+      <a class="btn btn-trait" href="https://wa.me/33679109266" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+      <a class="btn btn-trait" href="mailto:lamatelotehonfleur@hotmail.com?subject=R%C3%A9servation"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 5.500h17v13h-17zM4 6.500l8 6.500 8-6.500"/></svg><span data-en="Email" data-es="Correo" data-it="E-mail" data-nl="E-mail" data-de="E-Mail" data-kr="이메일">E-mail</span></a>
+    </div>
+    <p class="adresse-mail">lamatelotehonfleur@hotmail.com</p>
+  </div>
+  <div class="venir-bloc">
+    <h3 data-en="Opening hours" data-es="Horario" data-it="Orari" data-nl="Openingstijden" data-de="Öffnungszeiten" data-kr="영업시간">Horaires</h3>
+    <p class="heures" data-en="10 am – 10 pm" data-es="10:00 – 22:00" data-it="10:00 – 22:00" data-nl="10.00 – 22.00 uur" data-de="10 – 22 Uhr" data-kr="10:00 – 22:00">10h – 22h</p>
+    <p data-en="Every day except Tuesday" data-es="Todos los días excepto el martes" data-it="Tutti i giorni tranne il martedì" data-nl="Elke dag behalve dinsdag" data-de="Täglich außer Dienstag" data-kr="화요일 제외 매일">Tous les jours sauf le mardi</p>
+    <p class="etat" data-etat hidden><i></i><span></span></p>
+  </div>
+  <div class="venir-bloc">
+    <h3 data-en="Find us" data-es="Dónde estamos" data-it="Dove siamo" data-nl="Adres en route" data-de="Anfahrt" data-kr="오시는 길">Nous trouver</h3>
+    <address>96 quai Sainte-Catherine<br>4 rue du Dauphin<br>14600 Honfleur</address>
+    <a class="btn btn-trait" href="https://www.google.com/maps/dir/?api=1&amp;destination=La+Matelote%2C+96+Quai+Sainte-Catherine%2C+14600+Honfleur" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.600 7-11.500a7 7 0 0 0-14 0C5 14.400 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span data-en="Directions" data-es="Cómo llegar" data-it="Indicazioni" data-nl="Route" data-de="Route" data-kr="길찾기">Itinéraire</span></a>
+  </div>
+</section>
+</main>
 
-                <div class="info-divider">❖ ❖ ❖</div>
+<footer class="pied">
+  <p class="pied-marque" lang="fr">La Matelote</p>
+  <div class="reseaux">
+    <a href="https://www.facebook.com/people/La-Matelote-Honfleur/61556094094829/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+    <a href="https://www.instagram.com/LAMATELOTEHONFLEUR/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://wa.me/33679109266" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  </div>
+  <button class="btn-langue" type="button" popovertarget="langues" data-aria="langue"><i class="drapeau d-fr"></i><span class="nom-langue">Langue</span></button>
+  <p>© 2026 La Matelote &nbsp; <a href="mentions-legales.html" data-en="Legal notice" data-es="Aviso legal" data-it="Note legali" data-nl="Juridische informatie" data-de="Impressum" data-kr="법적 고지">Mentions légales</a></p>
+</footer>
 
-                <div class="info-block">
-                    <h3>Réservations (Salle à l'étage)</h3>
-                    <div class="info-actions">
-                        <a href="tel:0981287611" class="link-tel-btn">Par téléphone</a>
-                        <a href="mailto:lamatelotehonfleur@hotmail.com?subject=R%C3%A9servation" class="link-mail-btn">Par mail</a>
-                    </div>
-                    <p class="info-contact-details">
-                        <a href="tel:0981287611">09 81 28 76 11</a><br>
-                        <a href="mailto:lamatelotehonfleur@hotmail.com?subject=R%C3%A9servation">lamatelotehonfleur@hotmail.com</a>
-                    </p>
-                    <p class="info-note"><em>(Pas de réservation en terrasse, sans rendez-vous)</em></p>
-                </div>
-            </div>
-            <div class="info-image-col">
-                <img src="image_facade_matelote.jpg" alt="Terrasse et façade du restaurant La Matelote à Honfleur">
-            </div>
-        </div>
-    </section>
+<nav class="barre" data-aria="rapide">
+  <a href="#menus"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.500v17M4.500 3.500v5a2.500 2.500 0 0 0 5 0v-5M17 13.500v7M17 3.500c-2 1-3 3.500-3 6.500v3.500h3z"/></svg><span data-en="Set menus" data-es="Menús" data-it="Menù" data-nl="Menu’s" data-de="Menüs" data-kr="세트">Menus</span></a>
+  <a href="#carte"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 4.500v14c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2v-14C17 4.500 14 5 12 6.500zM12 6.500v14"/></svg><span data-en="Menu" data-es="Carta" data-it="Carta" data-nl="Kaart" data-de="Karte" data-kr="메뉴">Carte</span></a>
+  <a href="tel:+33981287611"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 3.500h3l1.600 4.200-2 1.500a12 12 0 0 0 5.700 5.700l1.500-2 4.200 1.600v3a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><span data-en="Call" data-es="Llamar" data-it="Chiamate" data-nl="Bellen" data-de="Anrufen" data-kr="전화">Appeler</span></a>
+  <a href="#venir"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5.300l3.300 2"/></svg><span data-en="Info" data-es="Info" data-it="Info" data-nl="Info" data-de="Infos" data-kr="안내">Infos</span></a>
+</nav>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
-        <p>&copy; 2026 La Matelote - Tous droits réservés | <a href="mentions-legales.html">Mentions légales</a> | Site web optimisé et éco-responsable</p>
-    </footer>
-
-    <!-- SCRIPT JAVASCRIPT POUR LES HORAIRES -->
-    <script>
-        const horaires = {
-            0: "Ouvert (10h - 22h)",      // Dimanche
-            1: "Ouvert (10h - 22h)",      // Lundi
-            2: "Fermé aujourd'hui",       // Mardi
-            3: "Ouvert (10h - 22h)",      // Mercredi
-            4: "Ouvert (10h - 22h)",      // Jeudi
-            5: "Ouvert (10h - 22h)",      // Vendredi
-            6: "Ouvert (10h - 22h)"       // Samedi
-        };
-
-        const jourActuel = new Date().getDay();
-        const elementHoraire = document.getElementById("horaire-du-jour");
-        if(elementHoraire) {
-            elementHoraire.textContent = horaires[jourActuel];
-        }
-    </script>
-
-    <!-- SCRIPT JAVASCRIPT POUR LA TRADUCTION DE LA CARTE -->
-    <script>
-        const btnDe = document.getElementById("lang-toggle-de");
-        const btnNl = document.getElementById("lang-toggle-nl");
-        const btnEn = document.getElementById("lang-toggle-en");
-        const btnEs = document.getElementById("lang-toggle-es");
-        const btnIt = document.getElementById("lang-toggle-it");
-        const btnKr = document.getElementById("lang-toggle-kr");
-        const carteSection = document.getElementById("carte");
-        let currentLang = "fr";
-
-        function setLang(lang) {
-            currentLang = lang;
-            document.querySelectorAll("[data-en]").forEach(function (el) {
-                if (el.dataset.fr === undefined) {
-                    el.dataset.fr = el.innerHTML;
-                }
-                if (lang === "en") {
-                    el.innerHTML = el.dataset.en;
-                } else if (lang === "es") {
-                    el.innerHTML = el.dataset.es;
-                } else if (lang === "it") {
-                    el.innerHTML = el.dataset.it;
-                } else if (lang === "nl") {
-                    el.innerHTML = el.dataset.nl;
-                } else if (lang === "de") {
-                    el.innerHTML = el.dataset.de;
-                } else if (lang === "kr") {
-                    el.innerHTML = el.dataset.kr;
-                } else {
-                    el.innerHTML = el.dataset.fr;
-                }
-            });
-            if (btnDe) {
-                btnDe.classList.toggle("active", lang === "de");
-                btnDe.setAttribute("aria-pressed", String(lang === "de"));
-                btnDe.setAttribute("aria-label", lang === "de" ? "Voir la carte en français" : "Speisekarte auf Deutsch anzeigen");
-                btnDe.setAttribute("title", lang === "de" ? "Voir en français" : "Auf Deutsch anzeigen");
-            }
-            if (btnNl) {
-                btnNl.classList.toggle("active", lang === "nl");
-                btnNl.setAttribute("aria-pressed", String(lang === "nl"));
-                btnNl.setAttribute("aria-label", lang === "nl" ? "Voir la carte en français" : "Bekijk de kaart in het Nederlands");
-                btnNl.setAttribute("title", lang === "nl" ? "Voir en français" : "Bekijk in het Nederlands");
-            }
-            if (btnEn) {
-                btnEn.classList.toggle("active", lang === "en");
-                btnEn.setAttribute("aria-pressed", String(lang === "en"));
-                btnEn.setAttribute("aria-label", lang === "en" ? "Voir la carte en français" : "Voir la carte en anglais");
-                btnEn.setAttribute("title", lang === "en" ? "Voir en français" : "View in English");
-            }
-            if (btnEs) {
-                btnEs.classList.toggle("active", lang === "es");
-                btnEs.setAttribute("aria-pressed", String(lang === "es"));
-                btnEs.setAttribute("aria-label", lang === "es" ? "Voir la carte en français" : "Ver la carta en español");
-                btnEs.setAttribute("title", lang === "es" ? "Voir en français" : "Ver en español");
-            }
-            if (btnIt) {
-                btnIt.classList.toggle("active", lang === "it");
-                btnIt.setAttribute("aria-pressed", String(lang === "it"));
-                btnIt.setAttribute("aria-label", lang === "it" ? "Voir la carte en français" : "Vedere il menù in italiano");
-                btnIt.setAttribute("title", lang === "it" ? "Voir en français" : "Vedi in italiano");
-            }
-            if (btnKr) {
-                btnKr.classList.toggle("active", lang === "kr");
-                btnKr.setAttribute("aria-pressed", String(lang === "kr"));
-                btnKr.setAttribute("aria-label", lang === "kr" ? "Voir la carte en français" : "한국어로 메뉴 보기");
-                btnKr.setAttribute("title", lang === "kr" ? "Voir en français" : "한국어로 보기");
-            }
-        }
-
-        if (btnDe && carteSection) {
-            btnDe.addEventListener("click", function () {
-                setLang(currentLang === "de" ? "fr" : "de");
-            });
-        }
-        if (btnNl && carteSection) {
-            btnNl.addEventListener("click", function () {
-                setLang(currentLang === "nl" ? "fr" : "nl");
-            });
-        }
-        if (btnEn && carteSection) {
-            btnEn.addEventListener("click", function () {
-                setLang(currentLang === "en" ? "fr" : "en");
-            });
-        }
-        if (btnEs && carteSection) {
-            btnEs.addEventListener("click", function () {
-                setLang(currentLang === "es" ? "fr" : "es");
-            });
-        }
-        if (btnIt && carteSection) {
-            btnIt.addEventListener("click", function () {
-                setLang(currentLang === "it" ? "fr" : "it");
-            });
-        }
-        if (btnKr && carteSection) {
-            btnKr.addEventListener("click", function () {
-                setLang(currentLang === "kr" ? "fr" : "kr");
-            });
-        }
-    </script>
+<script src="site.js?v=1" defer></script>
 </body>
 </html>

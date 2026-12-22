@@ -1,0 +1,460 @@
+/* Menu de la Saint-Sylvestre 2026.
+   Après les fêtes : supprimer ce fichier, le dossier sylvestre/, la ligne <link> et les blocs data-sylvestre de index.html. */
+
+/* ---------- Bandeau tout en haut ---------- */
+.syl-bandeau {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 46px;
+    padding: 10px 20px;
+    background: #10145a;
+    color: #fff6dc;
+    font-size: 0.95rem;
+    line-height: 1.35;
+    text-align: center;
+    text-wrap: balance;
+    text-decoration: none;
+}
+
+.syl-bandeau i {
+    font-style: normal;
+    opacity: 0.85;
+}
+
+.syl-bandeau svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    color: #f3c35a;
+}
+
+.syl-bandeau span {
+    text-decoration: underline;
+    text-decoration-color: rgba(243, 195, 90, 0.65);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.syl-bandeau:hover span {
+    text-decoration-color: #f3c35a;
+    text-decoration-thickness: 2px;
+}
+
+.syl-bandeau:focus-visible {
+    outline: 3px solid #f3c35a;
+    outline-offset: -5px;
+}
+
+.sylvestre a:focus-visible {
+    outline: 3px solid #10145a;
+    outline-offset: 3px;
+}
+
+.syl-cache {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* ---------- La feuille ---------- */
+.fete {
+    padding: 0 var(--marge) var(--sec);
+    overflow-x: clip; /* la guirlande dépasse de la feuille : sans cela, la page s'élargit sur téléphone */
+}
+
+/* Décors chargés seulement quand la feuille approche, pour ne pas ralentir l'arrivée sur le site */
+.sylvestre {
+    --givre-g: none;
+    --givre-d: none;
+    --boule: none;
+    --rouge: #b0121e;
+    --encre: #22283a;
+    --encre-douce: #565b6b;
+    position: relative;
+    max-width: 928px;
+    margin: 0 auto;
+    color: var(--encre);
+    border-radius: 6px;
+    box-shadow: 0 24px 50px -18px rgba(12, 16, 70, 0.38), 0 4px 14px rgba(12, 16, 70, 0.1);
+    word-break: keep-all;
+}
+
+.sylvestre.syl-proche {
+    --givre-g: url('sylvestre/givre-g.webp');
+    --givre-d: url('sylvestre/givre-d.webp');
+    --boule: url('sylvestre/boule-prix.webp');
+}
+
+.sylvestre ::selection {
+    background: var(--rouge);
+    color: #fff;
+}
+
+/* Le quai Sainte-Catherine, la nuit du 31 */
+.syl-nuit {
+    position: relative;
+    height: 330px;
+    overflow: hidden;
+    border-radius: 6px 6px 0 0;
+    background: #0a0e46;
+}
+
+.syl-nuit img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 0 0;
+}
+
+.syl-nuit::before,
+.syl-nuit::after {
+    content: "";
+    position: absolute;
+    inset: -260px 0 0;
+    background-repeat: repeat;
+    pointer-events: none;
+    animation: syl-neige 17s linear 3 paused;
+}
+
+.syl-nuit::before {
+    z-index: 1;
+    background-image:
+        radial-gradient(circle at 22px 34px, #fff 1.7px, transparent 2.4px),
+        radial-gradient(circle at 148px 96px, rgba(255, 255, 255, 0.85) 1.3px, transparent 2px),
+        radial-gradient(circle at 84px 178px, rgba(255, 255, 255, 0.9) 2.1px, transparent 2.9px),
+        radial-gradient(circle at 204px 226px, rgba(255, 255, 255, 0.75) 1.4px, transparent 2.1px);
+    background-size: 240px 260px;
+}
+
+.syl-nuit::after {
+    background-image:
+        radial-gradient(circle at 60px 70px, rgba(255, 255, 255, 0.6) 1px, transparent 1.7px),
+        radial-gradient(circle at 118px 20px, rgba(255, 255, 255, 0.5) 1.1px, transparent 1.8px),
+        radial-gradient(circle at 20px 108px, rgba(255, 255, 255, 0.55) 0.9px, transparent 1.6px);
+    background-size: 150px 130px;
+    animation-duration: 26s;
+    animation-iteration-count: 2;
+}
+
+/* La neige et la boule s'animent quand la feuille arrive à l'écran, puis s'arrêtent */
+.syl-vu .syl-nuit::before,
+.syl-vu .syl-nuit::after,
+.syl-vu .syl-boule {
+    animation-play-state: running;
+}
+
+@keyframes syl-neige {
+    to { transform: translate3d(0, 260px, 0); }
+}
+
+/* La guirlande cache la jonction entre la nuit et le papier */
+.syl-guirlande {
+    position: absolute;
+    z-index: 3;
+    top: 214px;
+    left: 50%;
+    width: 1118px;
+    max-width: none;
+    height: auto;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.syl-papier {
+    position: relative;
+    overflow: hidden;
+    overflow: clip; /* sans cela, le lien « Réserver » fait glisser le contenu à l'intérieur de la feuille */
+    padding: 14.9rem 48px 128px;
+    text-align: center;
+    border-radius: 0 0 6px 6px;
+    background:
+        var(--givre-g) left -56px top 40px / 250px auto repeat-y,
+        var(--givre-d) right -56px top 0 / 250px auto repeat-y,
+        linear-gradient(90deg, #eef2f7, #fcfbf6 22%, #fdfcf8 50%, #fcfbf6 78%, #eef2f7);
+}
+
+/* Le prix, dans la boule accrochée au nœud */
+.syl-boule {
+    position: absolute;
+    z-index: 2;
+    top: 316px;
+    left: 50%;
+    width: 11.5rem;
+    height: 15.33rem;
+    margin-left: -5.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4.65rem;
+    background:
+        var(--boule) center / contain no-repeat,
+        radial-gradient(circle at 50% 63.4%, #a3101b 3.95rem, transparent 4rem);
+    color: #fff8e6;
+    font-family: 'Alex Brush', cursive;
+    font-weight: 400;
+    font-size: 4rem;
+    -webkit-text-stroke: 0.024em currentColor;
+    line-height: 1;
+    white-space: nowrap;
+    text-shadow: 0 2px 5px rgba(60, 0, 8, 0.65);
+    transform-origin: 50% 0;
+    animation: syl-balance 6.5s ease-in-out 0.3s 1 paused;
+}
+
+/* Comme si on venait de l'accrocher : elle se balance, puis s'immobilise */
+@keyframes syl-balance {
+    0%, 100% { transform: rotate(0); }
+    14% { transform: rotate(2.6deg); }
+    36% { transform: rotate(-1.9deg); }
+    57% { transform: rotate(1.1deg); }
+    77% { transform: rotate(-0.5deg); }
+}
+
+.syl-boule small {
+    margin-left: -0.04em;
+    font-size: 0.58em;
+}
+
+.syl-titre {
+    font-family: var(--script);
+    font-weight: 400;
+    font-size: 4.3rem;
+    line-height: 1.05;
+    color: var(--rouge);
+    text-wrap: balance;
+}
+
+.syl-date {
+    margin: 8px 0 4px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--encre);
+}
+
+.syl-liens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 10px;
+    margin-bottom: 26px;
+}
+
+.syl-liens .syl-vite {
+    font-weight: 600;
+    color: var(--rouge);
+}
+
+.syl-carte {
+    display: inline-block;
+    padding: 11px 12px;
+    font-size: 0.92rem;
+    color: var(--encre-douce);
+    text-underline-offset: 4px;
+}
+
+.syl-carte:hover {
+    color: var(--rouge);
+}
+
+.syl-plat {
+    display: block;
+    font-family: var(--titre);
+    font-weight: 600;
+    font-size: 1.62rem;
+    line-height: 1.22;
+    text-wrap: balance;
+}
+
+.syl-plat em {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.syl-nc {
+    white-space: nowrap;
+}
+
+.syl-detail {
+    display: block;
+    max-width: 34ch;
+    margin: 7px auto 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--encre-douce);
+    text-wrap: balance;
+}
+
+.syl-sep {
+    display: block;
+    width: 290px;
+    height: auto;
+    margin: 16px auto 8px;
+}
+
+/* Les trois propositions, séparées par « ou » */
+.syl-choix {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 44px;
+    list-style: none;
+}
+
+.syl-choix li {
+    position: relative;
+}
+
+.syl-ou {
+    position: absolute;
+    top: 1.95rem;
+    left: -22px;
+    transform: translate(-50%, -50%);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 1.4rem;
+    line-height: 1;
+    color: var(--rouge);
+}
+
+.syl-reserver {
+    scroll-margin-top: 50vh;
+    position: relative;
+    z-index: 1;
+    margin-top: 38px;
+}
+
+.syl-reserver a {
+    color: var(--rouge);
+}
+
+.syl-reserver .syl-appel {
+    display: inline-block;
+    padding: 13px 29px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    background: var(--rouge);
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.05rem;
+    font-variant-numeric: tabular-nums;
+    text-decoration: none;
+    box-shadow: 0 8px 18px -6px rgba(130, 8, 20, 0.55);
+    transition: background 0.25s, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.syl-reserver .syl-appel:hover {
+    background: #8d0c17;
+    transform: translateY(-2px);
+}
+
+.syl-reserver .syl-wa {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 11px 24px;
+    border: 2px solid var(--rouge);
+    border-radius: 30px;
+    background: #fdfcf8;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background 0.25s, color 0.25s;
+}
+
+.syl-wa svg {
+    flex: none;
+    width: 21px;
+    height: 21px;
+}
+
+.syl-reserver .syl-wa:hover {
+    background: var(--rouge);
+    color: #fff;
+}
+
+.syl-bouquet-d,
+.syl-bouquet-g {
+    position: absolute;
+    bottom: 0;
+    height: auto;
+    pointer-events: none;
+}
+
+.syl-bouquet-d { right: 0; width: 400px; margin: 0 -62px -46px 0; }
+.syl-bouquet-g { left: 0; width: 262px; }
+
+:lang(ko) .syl-titre { font-size: 2.7rem; font-weight: 600; }
+:lang(ko) .syl-plat { font-size: 1.3rem; }
+
+/* L'image d'accueil laisse la place au bandeau */
+@media (min-width: 941px) {
+    body:has(.syl-bandeau) .accueil { height: clamp(500px, calc(100svh - var(--entete) - 68px), 780px); }
+}
+
+@media (max-width: 940px) and (min-height: 721px) and (orientation: portrait) {
+    body:has(.syl-bandeau) .accueil-photo { height: clamp(200px, 32svh, 400px); }
+}
+
+/* ---------- Tablette et téléphone ---------- */
+@media (max-width: 60em) {
+    .syl-papier { padding-left: 32px; padding-right: 32px; background-position: left -90px top 40px, right -90px top 0, 0 0; }
+    .syl-choix { column-gap: 48px; }
+    .syl-ou { left: -24px; font-size: 1.25rem; }
+    .syl-plat { font-size: 1.5rem; }
+    .syl-bouquet-d { width: 292px; margin: 0 -48px -36px 0; }
+    .syl-bouquet-g { width: 186px; }
+}
+
+@media (max-width: 47.5em) {
+    .syl-nuit { height: 232px; }
+    .syl-guirlande { top: 142px; width: 853px; }
+    .syl-boule { top: 214px; width: 9.875rem; height: 13.17rem; margin-left: -4.94rem; padding-top: 4rem; font-size: 3.45rem; background-image: var(--boule), radial-gradient(circle at 50% 63.4%, #a3101b 3.4rem, transparent 3.45rem); }
+    .syl-papier { padding: 12.4rem 20px 196px; background-size: 200px auto, 200px auto, auto; background-position: left -92px top 40px, right -92px top 0, 0 0; }
+    .syl-titre { font-size: clamp(2.4rem, 13.4vw, 4rem); }
+    .syl-liens { margin-bottom: 16px; }
+    .syl-sep { width: 250px; margin: 14px auto 6px; }
+    .syl-choix { grid-template-columns: 1fr; }
+    .syl-ou { position: static; font-size: 1.4rem; display: block; transform: none; margin: 13px 0 11px; }
+    .syl-bouquet-d { width: 268px; margin: 0 -44px -34px 0; }
+    .syl-bouquet-g { width: 178px; }
+}
+
+@media (max-width: 480px) {
+    .syl-bandeau { padding: 9px 14px; font-size: 0.88rem; }
+    .syl-bandeau span { max-width: 14.5rem; }
+    .syl-guirlande { width: 485px; }
+}
+
+/* Téléphone couché : le prix et le titre restent visibles en arrivant */
+@media (max-height: 500px) and (min-width: 481px) {
+    .syl-nuit { height: 96px; }
+    .syl-nuit img { object-position: 0 12%; }
+    .syl-guirlande { top: 0; width: 760px; }
+    .syl-boule { top: 58px; width: 8.6rem; height: 11.47rem; margin-left: -4.3rem; padding-top: 3.45rem; font-size: 3rem; background-image: var(--boule), radial-gradient(circle at 50% 63.4%, #a3101b 2.95rem, transparent 3rem); }
+    .syl-papier { padding-top: 9.2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .syl-nuit::before,
+    .syl-nuit::after,
+    .syl-boule { animation: none; }
+    .syl-reserver .syl-appel { transition: none; }
+}
+
+@media print {
+    .syl-bandeau, .syl-wa, .syl-nuit, .syl-guirlande, .syl-bouquet-d, .syl-bouquet-g, .syl-liens { display: none; }
+    .sylvestre { box-shadow: none; margin: 0; }
+    .syl-papier { padding: 0; background: none; overflow: visible; }
+    .syl-boule { position: static; width: auto; height: auto; margin: 0; padding: 0; background: none; color: #8d0c17; text-shadow: none; animation: none; }
+    .syl-sep { width: 170px; margin: 4px auto; }
+    .syl-reserver { margin-top: 14px; }
+    .syl-reserver .syl-appel { padding: 0; background: none; color: #8d0c17; box-shadow: none; }
+}
