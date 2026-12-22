@@ -157,6 +157,10 @@ body {
     border-radius: 50%;
 }
 
+.badge-horaire.ferme .dot {
+    background-color: #c0392b;
+}
+
 .social-links {
     display: flex;
     align-items: center;
@@ -1088,4 +1092,62 @@ body {
 
 .site-footer a {
     color: #fff;
+}
+
+/* Petits téléphones : le titre passe au-dessus des drapeaux, qui tiennent alors tous à l'écran */
+@media (max-width: 480px) {
+    .carte-header-top {
+        flex-wrap: wrap;
+        gap: 10px 12px;
+        margin-bottom: 12px;
+    }
+
+    .carte-header h2 {
+        order: -1;
+        flex-basis: 100%;
+    }
+}
+
+/* Très petits téléphones : le bouton « Appeler » ne dépasse plus de l'écran */
+@media (max-width: 389px) {
+    .header-container {
+        padding-left: 12px;
+        padding-right: 12px;
+        gap: 4px;
+    }
+
+    .logo h1 {
+        font-size: 1.6rem;
+    }
+
+    .header-info,
+    .social-links {
+        gap: 4px;
+    }
+
+    .badge-horaire {
+        padding: 5px 7px;
+        font-size: 0.68rem;
+    }
+
+    .btn-appel {
+        padding: 7px 8px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 345px) {
+    .logo h1 {
+        font-size: 1.35rem;
+    }
+
+    .logo .subtitle {
+        font-size: 0.55rem;
+        letter-spacing: 1px;
+    }
+
+    .social-link svg {
+        width: 17px;
+        height: 17px;
+    }
 }

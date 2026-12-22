@@ -1,7 +1,7 @@
 /* Menu de la Saint-Sylvestre 2026.
    Après les fêtes : supprimer ce fichier, le dossier sylvestre/, la ligne <link> et les blocs data-sylvestre de index.html. */
 
-/* ---------- Bandeau tout en haut ---------- */
+/* ---------- Bandeau sous l'en-tête ---------- */
 .syl-bandeau {
     position: relative;
     z-index: 5;
@@ -64,11 +64,6 @@
 }
 
 /* ---------- La feuille ---------- */
-.fete {
-    padding: 0 var(--marge) var(--sec);
-    overflow-x: clip; /* la guirlande dépasse de la feuille : sans cela, la page s'élargit sur téléphone */
-}
-
 /* Décors chargés seulement quand la feuille approche, pour ne pas ralentir l'arrivée sur le site */
 .sylvestre {
     --givre-g: none;
@@ -78,11 +73,11 @@
     --encre: #22283a;
     --encre-douce: #565b6b;
     position: relative;
-    max-width: 928px;
-    margin: 0 auto;
+    margin: 0 auto 70px;
     color: var(--encre);
     border-radius: 6px;
     box-shadow: 0 24px 50px -18px rgba(12, 16, 70, 0.38), 0 4px 14px rgba(12, 16, 70, 0.1);
+    scroll-margin-top: 130px;
     word-break: keep-all;
 }
 
@@ -224,7 +219,7 @@
 }
 
 .syl-titre {
-    font-family: var(--script);
+    font-family: 'Alex Brush', cursive;
     font-weight: 400;
     font-size: 4.3rem;
     line-height: 1.05;
@@ -266,7 +261,7 @@
 
 .syl-plat {
     display: block;
-    font-family: var(--titre);
+    font-family: 'Cormorant Garamond', Georgia, serif;
     font-weight: 600;
     font-size: 1.62rem;
     line-height: 1.22;
@@ -391,18 +386,6 @@
 .syl-bouquet-d { right: 0; width: 400px; margin: 0 -62px -46px 0; }
 .syl-bouquet-g { left: 0; width: 262px; }
 
-:lang(ko) .syl-titre { font-size: 2.7rem; font-weight: 600; }
-:lang(ko) .syl-plat { font-size: 1.3rem; }
-
-/* L'image d'accueil laisse la place au bandeau */
-@media (min-width: 941px) {
-    body:has(.syl-bandeau) .accueil { height: clamp(500px, calc(100svh - var(--entete) - 68px), 780px); }
-}
-
-@media (max-width: 940px) and (min-height: 721px) and (orientation: portrait) {
-    body:has(.syl-bandeau) .accueil-photo { height: clamp(200px, 32svh, 400px); }
-}
-
 /* ---------- Tablette et téléphone ---------- */
 @media (max-width: 60em) {
     .syl-papier { padding-left: 32px; padding-right: 32px; background-position: left -90px top 40px, right -90px top 0, 0 0; }
@@ -415,6 +398,7 @@
 
 @media (max-width: 47.5em) {
     .syl-nuit { height: 232px; }
+    .sylvestre { scroll-margin-top: 162px; }
     .syl-guirlande { top: 142px; width: 853px; }
     .syl-boule { top: 214px; width: 9.875rem; height: 13.17rem; margin-left: -4.94rem; padding-top: 4rem; font-size: 3.45rem; background-image: var(--boule), radial-gradient(circle at 50% 63.4%, #a3101b 3.4rem, transparent 3.45rem); }
     .syl-papier { padding: 12.4rem 20px 196px; background-size: 200px auto, 200px auto, auto; background-position: left -92px top 40px, right -92px top 0, 0 0; }
