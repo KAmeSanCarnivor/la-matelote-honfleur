@@ -1095,7 +1095,7 @@ body {
 }
 
 /* Petits téléphones : le titre passe au-dessus des drapeaux, qui tiennent alors tous à l'écran */
-@media (max-width: 480px) {
+@media (max-width: 540px) {
     .carte-header-top {
         flex-wrap: wrap;
         gap: 10px 12px;
@@ -1108,46 +1108,118 @@ body {
     }
 }
 
-/* Très petits téléphones : le bouton « Appeler » ne dépasse plus de l'écran */
-@media (max-width: 389px) {
-    .header-container {
-        padding-left: 12px;
-        padding-right: 12px;
-        gap: 4px;
+/* Une plage horaire reste sur une seule ligne */
+.insecable {
+    white-space: nowrap;
+}
+
+/* Coréen : on ne coupe pas un mot en fin de ligne */
+:lang(ko) body {
+    word-break: keep-all;
+}
+
+/* Téléphones : en-tête sur deux lignes nettes, « Réserver » arrive sur les infos et non sur la photo */
+.about-image img,
+.info-image-col img {
+    height: auto;
+}
+
+.dish-name {
+    font-variant-numeric: lining-nums;
+}
+
+#contact {
+    scroll-margin-top: 70px;
+}
+
+@media (max-width: 768px) {
+    .info-image-col {
+        order: 1;
+    }
+}
+
+/* Deux lignes : nom et « Appeler », puis horaires et réseaux */
+@media (max-width: 767px) {
+    #contact {
+        scroll-margin-top: 50px;
     }
 
+    .site-header {
+        padding: 8px 0;
+    }
+
+    .header-container {
+        flex-wrap: wrap;
+        gap: 2px 8px;
+        width: 94%;
+    }
+
+    /* passage à la deuxième ligne */
+    .header-container::after {
+        content: "";
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .logo {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+    }
+
+    .logo h1 {
+        white-space: nowrap;
+        line-height: 1.2;
+    }
+
+    .header-info {
+        display: contents;
+    }
+
+    .btn-appel {
+        white-space: nowrap;
+    }
+
+    .badge-horaire {
+        order: 2;
+        white-space: nowrap;
+    }
+
+    .social-links {
+        order: 3;
+        gap: 14px;
+    }
+
+    .social-link svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-block {
+        margin-left: 24px;
+    }
+
+    .info-block .info-contact-details {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 374px) {
     .logo h1 {
         font-size: 1.6rem;
     }
 
-    .header-info,
-    .social-links {
-        gap: 4px;
-    }
-
-    .badge-horaire {
-        padding: 5px 7px;
-        font-size: 0.68rem;
-    }
-
-    .btn-appel {
-        padding: 7px 8px;
-        font-size: 0.75rem;
+    .logo .subtitle {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
     }
 }
 
 @media (max-width: 345px) {
-    .logo h1 {
-        font-size: 1.35rem;
-    }
-
-    .logo .subtitle {
-        font-size: 0.55rem;
-        letter-spacing: 1px;
-    }
-
-    .social-link svg {
-        width: 17px;
-        height: 17px;
+    .dish-price {
+        white-space: normal;
+        text-align: right;
     }
 }
